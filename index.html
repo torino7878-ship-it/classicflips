@@ -2457,14 +2457,11 @@ if('serviceWorker' in navigator){window.addEventListener('load',function(){navig
    Dashboard → Products → Payment Links → Create link
    ──────────────────────────────────────────────────────────── */
 var STRIPE_LINKS = {
-  pro:          'https://buy.stripe.com/test_6oUaEXgt3gHH9Ax0Lm3ZK00',
-  pro_annual:   'https://buy.stripe.com/REPLACE_PRO_ANNUAL',
-  featured_std: 'https://buy.stripe.com/REPLACE_FEATURED_299',
-  featured_prem:'https://buy.stripe.com/REPLACE_FEATURED_999',
+  pro:          'https://buy.stripe.com/dRm5kD7WxgHHdQNcu43ZK0a',
 };
 function goStripe(plan){
   var url=STRIPE_LINKS[plan];
-  if(!url||url.indexOf('REPLACE')>=0){
+  if(!url){
     // Fallback: open bid modal to capture email until Stripe links are set
     openM('bidModal');
     showT('Creating your account — Pro upgrade coming!');

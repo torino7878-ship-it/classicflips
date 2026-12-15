@@ -13,8 +13,8 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="google-site-verification" content="-4EXMIeDENxyQcW6jHuMBT-21NFHXJqfzrjx-LVBEOs">
 <title>Classic Flips &#8212; Classic, Muscle &amp; Collector Cars for Sale | No Buyer Fees</title>
-<meta name="description" content="Classic, muscle and collector cars for sale from owners and dealers: hot rods, Pontiacs, Mustangs, Bel Airs and more. No buyer fees, prices in your currency, free to list and 4% only on sale.">
-<meta property="og:title" content="Classic Flips &#8212; Global Collector Car Auctions">
+<meta name="description" content="Classic, muscle and collector cars for sale from owners and dealers: hot rods, Pontiacs, Mustangs, Bel Airs and more. No buyer fees, prices in US dollars, free to list and 4% only on sale.">
+<meta property="og:title" content="Classic Flips &#8212; Global Collector Car Marketplace">
 <meta property="og:description" content="Buy and sell collector cars worldwide. Free to list. 4% fee only on sale.">
 <meta property="og:url" content="https://www.classicflips.com">
 <meta property="og:type" content="website">
@@ -28,7 +28,7 @@
 <meta name="twitter:description" content="Sell your collector car to buyers worldwide. Free to list, 4% only on sale, zero buyer fees.">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#0A0F0D">
-<meta name="keywords" content="classic cars for sale, muscle cars for sale, collector car marketplace, hot rods for sale, no buyer fee car auction, sell my classic car, classic flips">
+<meta name="keywords" content="classic cars for sale, muscle cars for sale, collector car marketplace, hot rods for sale, no buyer fee car marketplace, sell my classic car, classic flips">
 <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
 <link rel="canonical" href="https://www.classicflips.com">
 <link rel="preconnect" href="https://uploads.postiz.com" crossorigin>
@@ -41,8 +41,8 @@
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=DM+Sans:wght@400;500;600&display=swap" rel="preload" as="style" onload="this.onload=null;this.rel='stylesheet'">
 <noscript><link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet"></noscript>
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"Classic Flips","url":"https://www.classicflips.com","description":"Global collector car auction platform \u2014 JDM, muscle and European classics. Free to list, 4% fee on sale.","contactPoint":{"@type":"ContactPoint","email":"hello@classicflips.com","contactType":"customer service"},"sameAs":["https://www.instagram.com/biz.7878","https://www.tiktok.com/@classicflips1"],"areaServed":"Worldwide","foundingDate":"2026","address":{"@type":"PostalAddress","addressLocality":"Chilliwack","addressRegion":"BC","addressCountry":"CA"}}</script>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How does Classic Flips work?","acceptedAnswer":{"@type":"Answer","text":"Sellers list free, buyers bid worldwide. 4% fee only on successful sale. Buyer and seller complete payment directly; we recommend a licensed escrow service such as Escrow.com."}},{"@type":"Question","name":"What is the Flip Score?","acceptedAnswer":{"@type":"Answer","text":"Automated 0-100 estimate of flip potential based on public market data. Not an appraisal; always inspect before buying."}},{"@type":"Question","name":"How much does it cost to sell?","acceptedAnswer":{"@type":"Answer","text":"Free to list. 4% commission only when your vehicle sells. Pro members pay 2.5%."}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"Classic Flips Media","alternateName":"Classic Flips","url":"https://www.classicflips.com","description":"Global collector car marketplace \u2014 JDM, muscle and European classics. Free to list, 4% fee on sale.","contactPoint":{"@type":"ContactPoint","email":"hello@classicflips.com","contactType":"customer service"},"sameAs":["https://www.instagram.com/biz.7878","https://www.tiktok.com/@classicflips1"],"areaServed":"Worldwide","foundingDate":"2026","address":{"@type":"PostalAddress","addressLocality":"Chilliwack","addressRegion":"BC","addressCountry":"CA"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How does Classic Flips work?","acceptedAnswer":{"@type":"Answer","text":"Sellers list free, buyers make offers from anywhere. 4% fee only on successful sale. Buyer and seller complete payment directly; we recommend a licensed escrow service such as Escrow.com."}},{"@type":"Question","name":"What is the Flip Score?","acceptedAnswer":{"@type":"Answer","text":"Automated 0-100 estimate of flip potential based on public market data. Informational only. Not a guarantee of value or profit. Always inspect before buying."}},{"@type":"Question","name":"How much does it cost to sell?","acceptedAnswer":{"@type":"Answer","text":"Free to list. 4% commission only when your vehicle sells. Pro members pay 2.5%."}}]}</script>
 <style>
 *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
 :root{
@@ -165,6 +165,9 @@ img{display:block}
 .card-bid-label{font-size:11px;color:var(--muted2);margin-bottom:2px}
 .card-bid{font-size:22px;font-weight:700;font-family:var(--serif);color:var(--gold);transition:all .3s}
 .card-bids{font-size:12px;color:var(--muted2)}
+.fx-approx{font-size:13px;color:var(--muted)}
+.fx-note,.score-note{font-size:12px;color:var(--muted);line-height:1.5;margin:8px 0}
+#listings>.fx-note,#listings>.score-note{max-width:1200px;margin:8px auto;padding:0 24px}
 .card-time{text-align:right}
 .card-time-val{font-size:13px;font-weight:600;color:var(--green2)}
 .card-time-label{font-size:11px;color:var(--muted2)}
@@ -366,35 +369,34 @@ button,a,[onclick]{touch-action:manipulation;-webkit-tap-highlight-color:transpa
 ['scroll','touchstart','mousemove','keydown'].forEach(function(e){window.addEventListener(e,loadAds,{once:true,passive:true});});
 window.addEventListener('load',function(){setTimeout(loadAds,6000);});})();
 </script>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Car","name":"1968 Ford Torino Fastback","brand":{"@type":"Brand","name":"Ford"},"model":"Torino Fastback","vehicleModelDate":"1968","color":"Grabber Green","mileageFromOdometer":{"@type":"QuantitativeValue","value":68000,"unitCode":"KMT"},"vehicleEngine":{"@type":"EngineSpecification","name":"351 Windsor V8"},"image":"https://www.classicflips.com/torino/torino-5.jpg","url":"https://www.classicflips.com/","description":"1968 Ford Torino Fastback in Grabber Green with a 351 Windsor V8 and Flowmaster exhaust, 68,000 km, clean BC title. Live auction on Classic Flips, Chilliwack, BC, Canada."}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Car","name":"1968 Ford Torino Fastback","brand":{"@type":"Brand","name":"Ford"},"model":"Torino Fastback","vehicleModelDate":"1968","color":"Grabber Green","mileageFromOdometer":{"@type":"QuantitativeValue","value":68000,"unitCode":"KMT"},"vehicleEngine":{"@type":"EngineSpecification","name":"351 Windsor V8 (engine swap)"},"image":"https://www.classicflips.com/torino/torino-5.jpg","url":"https://www.classicflips.com/","description":"1968 Ford Torino Fastback in Grabber Green with a 351 Windsor V8 (engine swap) and Flowmaster exhaust, 68,000 km, clean BC title. For sale on Classic Flips, Chilliwack, BC, Canada."}</script>
 </head>
 <body class="body-mob">
 
-<a href="#listings" style="position:absolute;left:-999px;top:8px;z-index:9999;background:var(--gold);color:var(--dark);padding:8px 16px;font-weight:700;border-radius:4px" onfocus="this.style.left='8px'" onblur="this.style.left='-999px'">Skip to auctions</a>
+<a href="#listings" style="position:absolute;left:-999px;top:8px;z-index:9999;background:var(--gold);color:var(--dark);padding:8px 16px;font-weight:700;border-radius:4px" onfocus="this.style.left='8px'" onblur="this.style.left='-999px'">Skip to cars for sale</a>
 <div class="toasts" id="toasts"></div>
 
 <!-- NAV -->
 <nav class="nav" role="navigation" aria-label="Main navigation">
-  <div class="nav-logo" onclick="goPage('home')" aria-label="Classic Flips Home">Classic<span>Flips</span></div>
+  <div class="nav-logo" onclick="goPage('home')" aria-label="Classic Flips Home">Classic <span>Flips</span></div>
   <div class="nav-links" id="navLinks">
-    <button class="nav-btn" onclick="goPage('home');scrollSec('listings')">Auctions</button>
+    <button class="nav-btn" onclick="goPage('home');scrollSec('listings')">Cars for sale</button>
     <button class="nav-btn" onclick="scrollSec('how')">How it works</button>
     <button class="nav-btn" onclick="scrollSec('pricing')">Pricing</button>
     <button class="nav-btn" onclick="goPage('dashboard')">Dashboard</button>
     <!-- Currency Selector -->
     <div style="position:relative">
-      <button class="cur-sel" onclick="toggleCur(event)" id="curBtn" aria-label="Select currency">
-        <span id="curSymbol">$</span>
+      <button class="cur-sel" onclick="toggleCur(event)" id="curBtn" aria-label="Show approximate conversion in another currency">
+        <span id="curSymbol">US$</span>
         <span id="curCode">USD</span>
         <svg width="10" height="6" viewBox="0 0 10 6"><path d="M1 1l4 4 4-4" stroke="currentColor" stroke-width="1.5" fill="none" stroke-linecap="round"/></svg>
       </button>
       <div class="cur-dropdown" id="curDropdown">
-        <div class="cur-opt active" onclick="setCur('USD','$')">$ USD &#8212; US Dollar</div>
-        <div class="cur-opt" onclick="setCur('CAD','C$')">C$ CAD &#8212; Canadian Dollar</div>
-        <div class="cur-opt" onclick="setCur('EUR','&#8364;')">&#8364; EUR &#8212; Euro</div>
-        <div class="cur-opt" onclick="setCur('GBP','&#163;')">&#163; GBP &#8212; British Pound</div>
-        <div class="cur-opt" onclick="setCur('JPY','&#165;')">&#165; JPY &#8212; Japanese Yen</div>
-        <div class="cur-opt" onclick="setCur('AUD','A$')">A$ AUD &#8212; Australian Dollar</div>
+        <div class="cur-opt active" data-cur="USD" onclick="setCur('USD')">US$ USD &#8212; US Dollar (base)</div>
+        <div class="cur-opt" data-cur="CAD" onclick="setCur('CAD')">+ approx. CA$ CAD &#8212; Canadian Dollar</div>
+        <div class="cur-opt" data-cur="EUR" onclick="setCur('EUR')">+ approx. &#8364; EUR &#8212; Euro</div>
+        <div class="cur-opt" data-cur="GBP" onclick="setCur('GBP')">+ approx. &#163; GBP &#8212; British Pound</div>
+        <div class="cur-opt" data-cur="AUD" onclick="setCur('AUD')">+ approx. A$ AUD &#8212; Australian Dollar</div>
       </div>
     </div>
     <button class="btn-cta" onclick="openModal('sellModal')">List your car</button>
@@ -423,8 +425,8 @@ window.addEventListener('load',function(){setTimeout(loadAds,6000);});})();
       <div class="hero-stats">
         <div><div class="stat-n">0%</div><div class="stat-l">Buyer fees</div></div>
         <div><div class="stat-n">4%</div><div class="stat-l">Seller fee</div></div>
-        <div><div class="stat-n">6</div><div class="stat-l">Currencies</div></div>
-        <div><div class="stat-n">$0</div><div class="stat-l">Listing cost</div></div>
+        <div><div class="stat-n">US$</div><div class="stat-l">All prices</div></div>
+        <div><div class="stat-n">US$0</div><div class="stat-l">Listing cost</div></div>
         <div><div class="stat-n">24h</div><div class="stat-l">Listing review</div></div>
       </div>
     </div>
@@ -447,7 +449,7 @@ window.addEventListener('load',function(){setTimeout(loadAds,6000);});})();
       </div>
       <div class="trust-item">
         <svg class="trust-icon" viewBox="0 0 16 16" fill="none"><path d="M2 8h12M8 2v12" stroke="#C9A84C" stroke-width="1.2" stroke-linecap="round"/></svg>
-        Prices shown in 6 currencies
+        Prices in US$, with approx. conversions
       </div>
       <div class="trust-item">
         <svg class="trust-icon" viewBox="0 0 16 16" fill="none"><path d="M8 2a6 6 0 100 12A6 6 0 008 2zM8 6v2.5l1.5 1.5" stroke="#C9A84C" stroke-width="1.2" stroke-linecap="round"/></svg>
@@ -457,8 +459,8 @@ window.addEventListener('load',function(){setTimeout(loadAds,6000);});})();
   </div>
 
   <!-- LISTINGS -->
-  <section id="listings" aria-label="Live auctions">
-    <div class="filters" role="group" aria-label="Filter auctions">
+  <section id="listings" aria-label="Cars for sale">
+    <div class="filters" role="group" aria-label="Filter cars">
       <button class="f-btn active" onclick="filterCards('all',this)">All <span id="cnt"></span></button>
       <button class="f-btn" onclick="filterCards('muscle',this)">&#127482;&#127480; American Classics</button>
       <button class="f-btn" onclick="filterCards('euro',this)">&#127466;&#127482; European</button>
@@ -468,6 +470,8 @@ window.addEventListener('load',function(){setTimeout(loadAds,6000);});})();
       <span class="sponsor-text"><strong>Need financing?</strong> Tell us what you need and we'll help you find an independent collector-car lender.</span>
       <button class="btn btn-outline" style="padding:8px 16px;font-size:13px;border-radius:8px;white-space:nowrap" onclick="openModal('financeModal')">Request a quote &#8594;</button>
     </div>
+    <p class="fx-note" style="display:none">Converted prices are estimates and may change with exchange rates. The final sale is completed in the listing currency.</p>
+    <p class="score-note">AI Flip Score: Informational only. Not a guarantee of value or profit.</p>
     <div class="grid" id="carGrid" role="list" aria-label="Car listings"></div>
     <div id="recentlySold" style="margin-top:48px">
       <div class="eyebrow">Recently sold</div>
@@ -488,8 +492,8 @@ window.addEventListener('load',function(){setTimeout(loadAds,6000);});})();
     <h2 class="sec-title" id="how-title">How Classic Flips works</h2>
     <p class="sec-sub">Simple, low-cost and open to buyers worldwide. Zero listing cost.</p>
     <div class="steps">
-      <div class="step"><div class="step-n">1</div><div class="step-t">List for free</div><div class="step-d">Submit your car with photos and reserve price. We review your listing and aim to publish within 24 hours.</div></div>
-      <div class="step"><div class="step-n">2</div><div class="step-t">Buyers bid worldwide</div><div class="step-d">Your listing is open to buyers anywhere in the world, with prices shown in their currency and an AI Flip Score.</div></div>
+      <div class="step"><div class="step-n">1</div><div class="step-t">List for free</div><div class="step-d">Submit your car with photos and reserve price (kept private, never shown to buyers). We review your listing and aim to publish within 24 hours.</div></div>
+      <div class="step"><div class="step-n">2</div><div class="step-t">Buyers make offers worldwide</div><div class="step-d">Your listing is open to buyers anywhere in the world, with prices in US$, approximate conversions and an AI Flip Score.</div></div>
       <div class="step"><div class="step-n">3</div><div class="step-t">Close the deal safely</div><div class="step-d">Buyer and seller complete the sale directly. We recommend paying through a licensed escrow service such as Escrow.com and confirming title before any money moves.</div></div>
       <div class="step"><div class="step-n">4</div><div class="step-t">Just 4% commission</div><div class="step-d">We take 4% only when you sell, well below the 10%+ many auction houses charge. Pro members pay 2.5%.</div></div>
     </div>
@@ -505,22 +509,22 @@ window.addEventListener('load',function(){setTimeout(loadAds,6000);});})();
     <div class="plans">
       <div class="plan">
         <div class="plan-name">Free</div>
-        <div class="plan-price">$0<span>/listing</span></div>
+        <div class="plan-price">US$0<span>/listing</span></div>
         <div class="plan-desc">Everything you need to list and sell your collector car worldwide.</div>
         <ul class="plan-features"><li>Unlimited photos</li><li>Worldwide buyer reach</li><li>AI Flip Score included</li><li>Escrow recommended for every sale</li><li>4% commission on sale</li></ul>
         <button class="btn btn-outline" style="width:100%;justify-content:center" onclick="openModal('sellModal')">List your car</button>
       </div>
       <div class="plan feat">
         <div class="plan-name">Pro</div>
-        <div class="plan-price">$49<span>/mo</span></div>
-        <div class="plan-desc">For serious collectors who want every edge: early access, lower fees, priority support.</div>
-        <ul class="plan-features"><li>Everything in Free</li><li>24h early auction access</li><li>Reduced fee &#8212; 2.5% (vs 4%)</li><li>Full Flip Score history</li><li>Priority help arranging inspections</li><li>Priority email support</li></ul>
+        <div class="plan-price">US$49<span>/month</span></div>
+        <div class="plan-desc">For serious collectors who want every edge: early access, lower fees, priority support. On a US$55,000 sale, the Pro rate saves US$825 in seller fees, before the US$49/month membership.</div>
+        <ul class="plan-features"><li>Everything in Free</li><li>24h early access to new listings</li><li>Reduced fee &#8212; 2.5% (vs 4%)</li><li>Full Flip Score history</li><li>Priority help arranging inspections</li><li>Priority email support</li></ul>
         <button class="btn btn-gold" style="width:100%;justify-content:center" onclick="openModal('proModal')">Go Pro &#8212; cancel anytime</button>
       </div>
       <div class="plan">
         <div class="plan-name">Founding Dealer</div>
-        <div class="plan-price">$0<span>/first 90 days</span></div>
-        <div class="plan-desc">For dealers with 5+ collector cars. Limited spots for our first dealer partners. Then $49/mo, locked in, cancel anytime.</div>
+        <div class="plan-price">US$0<span>/first 90 days</span></div>
+        <div class="plan-desc">For dealers with 5+ collector cars. Limited spots for our first dealer partners. Then US$49/month, locked in, cancel anytime.</div>
         <ul class="plan-features"><li>Everything in Pro</li><li>2.5% fee, only when a car sells</li><li>We list your inventory for you</li><li>1 free Featured homepage spot</li><li>No card, no contract</li></ul>
         <button class="btn btn-outline" style="width:100%;justify-content:center" onclick="openModal('dealerModal')">Become a dealer partner</button>
       </div>
@@ -547,7 +551,7 @@ window.addEventListener('load',function(){setTimeout(loadAds,6000);});})();
   <!-- EMAIL CAPTURE -->
   <div class="email-sec">
     <div class="eyebrow" style="justify-content:center">Stay ahead</div>
-    <h2 style="font-family:var(--serif);font-size:32px;margin-bottom:12px">Get early access to new auctions</h2>
+    <h2 style="font-family:var(--serif);font-size:32px;margin-bottom:12px">Get early access to new listings</h2>
     <p style="color:var(--muted);font-size:15px">New listings hit your inbox before they go public. Free forever.</p>
     <form class="email-form" onsubmit="subEmail(event)">
       <input class="email-inp" type="email" id="emailInp" placeholder="your@email.com" required autocomplete="email" aria-label="Email address">
@@ -571,7 +575,7 @@ window.addEventListener('load',function(){setTimeout(loadAds,6000);});})();
           <svg width="48" height="48" viewBox="0 0 48 48" fill="none"><path d="M6 30c0-4 2-7 6-9l4-2h16l4 2c4 2 6 5 6 9" stroke="#09090B" stroke-width="2.5" stroke-linecap="round"/><ellipse cx="24" cy="28" rx="12" ry="5" fill="#09090B" opacity=".3"/><circle cx="12" cy="30" r="4" fill="#09090B"/><circle cx="36" cy="30" r="4" fill="#09090B"/></svg>
         </div>
         <div style="font-weight:600;font-size:14px">Classic Flips Media</div>
-        <div style="font-size:12px;color:var(--muted)">Founder, Classic Flips</div>
+        <div style="font-size:12px;color:var(--muted)">The team behind Classic Flips</div>
       </div>
     </div>
   </section>
@@ -580,14 +584,14 @@ window.addEventListener('load',function(){setTimeout(loadAds,6000);});})();
   <footer class="footer" role="contentinfo">
     <div class="footer-grid">
       <div>
-        <div class="footer-logo">Classic<span>Flips</span></div>
-        <p class="footer-tag">The global marketplace for collector car auctions. JDM, muscle, and European classics.</p>
+        <div class="footer-logo">Classic <span>Flips</span></div>
+        <p class="footer-tag">The global marketplace for collector cars. JDM, muscle, and European classics.</p>
         <p class="footer-contact"><a href="mailto:hello@classicflips.com">hello@classicflips.com</a></p>
       </div>
       <div>
         <div class="footer-head">Platform</div>
         <ul class="footer-links">
-          <li><button onclick="scrollSec('listings')">Live Auctions</button></li>
+          <li><button onclick="scrollSec('listings')">Cars for sale</button></li>
           <li><button onclick="scrollSec('how')">How it works</button></li>
           <li><button onclick="scrollSec('pricing')">Pricing</button></li>
           <li><button onclick="openModal('sellModal')">List a car</button></li>
@@ -611,8 +615,8 @@ window.addEventListener('load',function(){setTimeout(loadAds,6000);});})();
       </div>
     </div>
     <div class="footer-bot">
-      <span>&#169; 2026 Classic Flips &#183; Classic Flips Media &#183; Chilliwack, BC, Canada</span>
-      <span>Collector car auctions, open worldwide</span>
+      <span>&#169; 2026 Classic Flips Media &#183; Chilliwack, BC, Canada</span>
+      <span>Collector cars, open worldwide</span>
     </div>
   </footer>
 
@@ -623,7 +627,7 @@ window.addEventListener('load',function(){setTimeout(loadAds,6000);});})();
   <div style="padding:80px 24px 12px;max-width:1200px;margin:0 auto">
     <button onclick="goPage('home')" style="color:var(--muted);font-size:13px;display:flex;align-items:center;gap:6px">
       <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M10 12L6 8l4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
-      Back to auctions
+      Back to cars for sale
     </button>
   </div>
   <div class="auc-gallery">
@@ -645,21 +649,23 @@ window.addEventListener('load',function(){setTimeout(loadAds,6000);});})();
         <div class="auc-gauge-info">
           <div class="auc-gauge-label">AI Flip Score</div>
           <div class="auc-gauge-score" id="aucScoreNum">&#8212;</div>
-          <div class="auc-gauge-desc" id="aucScoreDesc">Strong flip potential &#8212; buy signal</div>
+          <div class="auc-gauge-desc" id="aucScoreDesc">Not scored yet</div>
           <ul id="aucWhy" style="margin:8px 0 0;padding-left:16px;font-size:12px;color:var(--text);line-height:1.6"></ul>
-          <div style="font-size:11px;color:var(--muted2);margin-top:6px">Automated estimate from the listing details and asking price. Not an appraisal.</div>
+          <div style="font-size:11px;color:var(--muted2);margin-top:6px">Automated estimate from the listing details and asking price. Not an appraisal. <strong>Informational only. Not a guarantee of value or profit.</strong></div>
         </div>
       </div>
-      <p style="font-size:14px;color:var(--muted);line-height:1.8;max-width:600px" id="aucDesc">A 1968 Ford Torino Fastback in Grabber Green with the 351 Windsor V8 and Flowmaster exhaust. 68,000 km, clean BC title, located in Chilliwack, BC.</p>
+      <p style="font-size:14px;color:var(--muted);line-height:1.8;max-width:600px" id="aucDesc">A 1968 Ford Torino Fastback in Grabber Green with a 351 Windsor V8 (engine swap) and Flowmaster exhaust. 68,000 km, clean BC title, located in Chilliwack, BC.</p>
       <div id="aucSpecs" style="display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:8px 16px;margin-top:20px;max-width:600px;font-size:13px"></div>
       <p id="aucDocs" style="font-size:13px;color:var(--muted);margin-top:14px;max-width:600px"></p>
     </div>
     <div class="auc-sidebar">
-      <p class="auc-price-label" id="aucPriceLabel">Starting bid</p>
-      <div class="auc-price" id="aucPrice">$35,145</div>
+      <p class="auc-price-label" id="aucPriceLabel">Asking price</p>
+      <div class="auc-price" id="aucPrice">US$39,900</div>
+      <p class="fx-approx" id="aucApprox" style="display:none"></p>
+      <p class="fx-note" style="display:none">Converted prices are estimates and may change with exchange rates. The final sale is completed in the listing currency.</p>
       <p class="auc-bids" id="aucBids"></p>
       <p class="auc-time" id="aucTime"></p>
-      <button class="btn btn-gold auc-btn" id="aucBidBtn" onclick="openModal('bidModal')">Place a bid &#8212; free to join</button>
+      <button class="btn btn-gold auc-btn" id="aucBidBtn" onclick="openModal('bidModal')">Make an offer or ask a question</button>
       <button class="btn btn-outline auc-btn" id="aucAlertBtn" onclick="openModal('alertModal')">Get updates on this car</button>
       <div class="partner-box">
         <p class="partner-head">Other services</p>
@@ -696,22 +702,22 @@ window.addEventListener('load',function(){setTimeout(loadAds,6000);});})();
       <button class="btn btn-gold" onclick="openModal('sellModal')">+ List a car</button>
     </div>
     <div class="dash-tabs">
-      <button class="dtab active" onclick="dTab(this,'dt-bids')">Active Bids</button>
+      <button class="dtab active" onclick="dTab(this,'dt-bids')">My Offers</button>
       <button class="dtab" onclick="dTab(this,'dt-watch')">Watchlist</button>
       <button class="dtab" onclick="dTab(this,'dt-listings')">My Listings</button>
-      <button class="dtab" onclick="dTab(this,'dt-won')">Won</button>
+      <button class="dtab" onclick="dTab(this,'dt-won')">Purchases</button>
     </div>
     <div id="dt-bids" class="dash-empty">
       <svg class="dash-empty-icon" viewBox="0 0 64 64" fill="none"><path d="M10 44c0-6 3-11 8-14l6-3h16l6 3c5 3 8 8 8 14" stroke="#8A9E8D" stroke-width="2" stroke-linecap="round"/><circle cx="20" cy="44" r="5" stroke="#8A9E8D" stroke-width="2"/><circle cx="44" cy="44" r="5" stroke="#8A9E8D" stroke-width="2"/></svg>
-      <p style="font-size:16px;font-weight:600;margin-bottom:8px;color:var(--text)">No active bids yet</p>
-      <p style="margin-bottom:20px">Browse live auctions and place your first bid</p>
-      <button class="btn btn-gold" onclick="goPage('home');scrollSec('listings')">Browse auctions</button>
+      <p style="font-size:16px;font-weight:600;margin-bottom:8px;color:var(--text)">No offers yet</p>
+      <p style="margin-bottom:20px">Browse cars for sale and make your first offer</p>
+      <button class="btn btn-gold" onclick="goPage('home');scrollSec('listings')">Browse cars</button>
     </div>
     <div id="dt-watch" class="dash-empty" style="display:none">
       <svg class="dash-empty-icon" viewBox="0 0 64 64" fill="none"><path d="M32 14C20 14 10 24 10 24s10 10 22 10 22-10 22-10S44 14 32 14z" stroke="#8A9E8D" stroke-width="2"/><circle cx="32" cy="24" r="4" stroke="#8A9E8D" stroke-width="2"/></svg>
       <p style="font-size:16px;font-weight:600;margin-bottom:8px;color:var(--text)">Watchlist is empty</p>
       <p style="margin-bottom:20px">Click &#9825; on any listing to watch it</p>
-      <button class="btn btn-gold" onclick="goPage('home');scrollSec('listings')">Browse auctions</button>
+      <button class="btn btn-gold" onclick="goPage('home');scrollSec('listings')">Browse cars</button>
     </div>
     <div id="dt-listings" class="dash-empty" style="display:none">
       <svg class="dash-empty-icon" viewBox="0 0 64 64" fill="none"><path d="M10 44c0-6 3-11 8-14l6-3h16l6 3c5 3 8 8 8 14" stroke="#8A9E8D" stroke-width="2" stroke-linecap="round"/><circle cx="20" cy="44" r="5" stroke="#8A9E8D" stroke-width="2"/><circle cx="44" cy="44" r="5" stroke="#8A9E8D" stroke-width="2"/></svg>
@@ -721,8 +727,8 @@ window.addEventListener('load',function(){setTimeout(loadAds,6000);});})();
     </div>
     <div id="dt-won" class="dash-empty" style="display:none">
       <svg class="dash-empty-icon" viewBox="0 0 64 64" fill="none"><path d="M20 8h24l-4 20H24L20 8z" stroke="#8A9E8D" stroke-width="2" stroke-linejoin="round"/><path d="M16 8H8M48 8h8M32 28v8M24 56h16" stroke="#8A9E8D" stroke-width="2" stroke-linecap="round"/><circle cx="32" cy="44" r="8" stroke="#8A9E8D" stroke-width="2"/></svg>
-      <p style="font-size:16px;font-weight:600;margin-bottom:8px;color:var(--text)">No won auctions yet</p>
-      <button class="btn btn-gold" onclick="goPage('home');scrollSec('listings')">Browse auctions</button>
+      <p style="font-size:16px;font-weight:600;margin-bottom:8px;color:var(--text)">No purchases yet</p>
+      <button class="btn btn-gold" onclick="goPage('home');scrollSec('listings')">Browse cars</button>
     </div>
   </div>
 </div>
@@ -740,11 +746,12 @@ window.addEventListener('load',function(){setTimeout(loadAds,6000);});})();
 <div class="fg"><label class="fl" for="s-model">Model</label><input class="fi" id="s-model" type="text" placeholder="Supra RZ Targa"></div>
 <div class="fg"><label class="fl" for="s-email">Email *</label><input class="fi" id="s-email" type="email" placeholder="you@email.com" required autocomplete="email"></div>
 <label style="display:flex;gap:10px;align-items:flex-start;font-size:13px;color:var(--muted);line-height:1.5;margin:4px 0 8px;cursor:pointer"><input type="checkbox" id="s-agree" value="agreed" class="agree-chk" style="margin-top:3px;width:16px;height:16px;flex-shrink:0;accent-color:#C9A84C"><span>I agree to the Terms, including the 4% fee (2.5% Pro) on a sale to any buyer Classic Flips introduces, for 12 months after the introduction, even if I remove the listing or sell elsewhere. <button type="button" onclick="event.preventDefault();openModal('termsModal')" style="color:var(--gold);text-decoration:underline;padding:0;font-size:13px">Read the Terms</button></span></label>
+<label style="display:flex;gap:10px;align-items:flex-start;font-size:13px;color:var(--muted);line-height:1.5;margin:4px 0 8px;cursor:pointer"><input type="checkbox" id="s-news" value="yes" class="news-chk" style="margin-top:3px;width:16px;height:16px;flex-shrink:0;accent-color:#C9A84C"><span>Yes, I'd like to receive newsletters, new collector car listings, market updates and offers from Classic Flips Media. I can unsubscribe at any time. (Optional)</span></label>
 <button class="btn btn-gold fsub" onclick="submitForm('sellModal','s-email','191504539634894464')">List My Car Free &#8594;</button>
 <p class="nocard-note">&#10003; No credit card required</p>
 </div>
-<div class="fsucc" id="sellModalSucc"><div class="fsucc-icon">&#127881;</div><h3>Application received!</h3><p>We'll review your listing and email you at <span id="sellEmailConf"></span> within 24 hours. Questions? hello@classicflips.com</p>
-<div class="upsell-box"><p class="upsell-title">&#11088; Sell with Pro and keep more</p><p class="upsell-sub">2.5% seller fee instead of 4%, plus early access to new listings.</p><button class="btn btn-outline upsell-btn" onclick="closeModal('sellModal');openModal('proModal')">See Pro &#8594;</button></div>
+<div class="fsucc" id="sellModalSucc"><div class="fsucc-icon">&#127881;</div><h3>Submission received!</h3><p>We'll review your submission and contact you within 24 hours.</p><p>Questions? <a href="mailto:hello@classicflips.com" style="color:var(--gold);text-decoration:underline">hello@classicflips.com</a></p>
+<div class="upsell-box"><p class="upsell-title">&#11088; Sell with Pro and keep more</p><p class="upsell-sub">2.5% seller fee instead of 4%, plus early access to new listings. US$49/month.</p><button class="btn btn-outline upsell-btn" onclick="closeModal('sellModal');openModal('proModal')">See Pro &#8594;</button></div>
 </div>
 </div></div>
 
@@ -754,7 +761,7 @@ window.addEventListener('load',function(){setTimeout(loadAds,6000);});})();
 <button class="modal-x" onclick="closeModal('dealerModal')" aria-label="Close">&#10005;</button>
 <div id="dealerModalForm">
 <h2 class="modal-title" id="dealer-title">Become a Founding Dealer</h2>
-<p class="modal-sub">First 90 days free, then $49/month. 2.5% fee only when a car sells. Send us your inventory link and we'll set up your listings for you.</p>
+<p class="modal-sub">First 90 days free, then US$49/month. 2.5% fee only when a car sells. Send us your inventory link and we'll set up your listings for you.</p>
 <div class="fg"><label class="fl" for="d-name">Dealership name</label><input class="fi" id="d-name" type="text" placeholder="Your dealership"></div>
 <div class="fg"><label class="fl" for="d-site">Inventory link (website or listings page)</label><input class="fi" id="d-site" type="text" placeholder="https://"></div>
 <div class="fg"><label class="fl" for="d-cars">Collector cars in stock</label><input class="fi" id="d-cars" type="text" placeholder="e.g. 12"></div>
@@ -773,14 +780,14 @@ window.addEventListener('load',function(){setTimeout(loadAds,6000);});})();
 <button class="modal-x" onclick="closeModal('bidModal')" aria-label="Close">&#10005;</button>
 <div class="modal-icon"><svg width="28" height="28" viewBox="0 0 28 28" fill="none"><path d="M14 4L4 9v7c0 5.8 4.3 11.2 10 12.5C19.7 27.2 24 21.8 24 16V9L14 4z" stroke="#22C55E" stroke-width="2" stroke-linejoin="round"/><path d="M10 14l3 3 6-6" stroke="#22C55E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
 <div id="bidModalForm">
-<h2 class="modal-title" id="bid-title">Place a bid</h2>
-<p class="modal-sub" id="bidSub">Register your bid and we'll email you with next steps and any updates on this auction.</p>
-<p style="font-size:12px;color:var(--muted);line-height:1.6;margin:-16px 0 20px;padding:10px 12px;border:1px solid var(--brd2);border-radius:8px"><strong style="color:var(--text)">How it works:</strong> we pass your bid or offer and questions to the seller, who replies within 1&#8211;2 business days. Nothing is charged and nothing is binding until you and the seller agree on a deal. Buyers never pay Classic Flips a fee. We email you and the seller to confirm the introduction.</p>
+<h2 class="modal-title" id="bid-title">Make an offer</h2>
+<p class="modal-sub" id="bidSub">Send your offer or question and we'll pass it to the seller.</p>
+<p style="font-size:12px;color:var(--muted);line-height:1.6;margin:-16px 0 20px;padding:10px 12px;border:1px solid var(--brd2);border-radius:8px"><strong style="color:var(--text)">How it works:</strong> we pass your offer and questions to the seller, who replies within 1&#8211;2 business days. Nothing is charged and nothing is binding until you and the seller agree on a deal. Buyers never pay Classic Flips a fee. We email you and the seller to confirm the introduction.</p>
 <div class="fg"><label class="fl" for="b-name">Full name</label><input class="fi" id="b-name" type="text" placeholder="Alex Johnson" autocomplete="name"></div>
 <div class="fg"><label class="fl" for="b-email">Email *</label><input class="fi" id="b-email" type="email" placeholder="alex@email.com" required autocomplete="email"></div>
-<div class="fg"><label class="fl" for="b-amt">Maximum bid (USD)</label><input class="fi" id="b-amt" type="number" placeholder="25000" min="0"></div>
+<div class="fg"><label class="fl" for="b-amt">Your offer (US$)</label><input class="fi" id="b-amt" type="number" placeholder="25000" min="0"></div>
 <div class="fg"><label class="fl" for="b-phone">Phone (optional)</label><input class="fi" id="b-phone" type="tel" placeholder="+1 604 555 0100" autocomplete="tel"></div>
-<button class="btn btn-gold fsub" id="bidSubmitBtn" onclick="submitForm('bidModal','b-email','191504531703465595')">Place bid &#8594;</button>
+<button class="btn btn-gold fsub" id="bidSubmitBtn" onclick="submitForm('bidModal','b-email','191504531703465595')">Send offer &#8594;</button>
 <p class="nocard-note">&#10003; No credit card required</p>
 </div>
 <div class="fsucc" id="bidModalSucc"><div class="fsucc-icon">&#9989;</div><h3>Sent!</h3><p>We'll pass this to the seller and email you at <span id="bidEmailConf"></span> with next steps.</p>
@@ -794,10 +801,10 @@ window.addEventListener('load',function(){setTimeout(loadAds,6000);});})();
 <button class="modal-x" onclick="closeModal('alertModal')" aria-label="Close">&#10005;</button>
 <div class="modal-icon"><svg width="28" height="28" viewBox="0 0 28 28" fill="none"><path d="M14 4a8 8 0 00-8 8v4l-2 4h20l-2-4v-4a8 8 0 00-8-8z" stroke="#22C55E" stroke-width="2" stroke-linejoin="round"/><path d="M12 24h4" stroke="#22C55E" stroke-width="2" stroke-linecap="round"/></svg></div>
 <div id="alertModalForm">
-<h2 class="modal-title" id="alert-title">Set bid alert</h2>
-<p class="modal-sub">We'll email you when there's news on this car, like a price change or the auction closing.</p>
+<h2 class="modal-title" id="alert-title">Get updates on this car</h2>
+<p class="modal-sub">We'll email you when there's news on this car, like a price change or a sale.</p>
 <div class="fg"><label class="fl" for="a-email">Email *</label><input class="fi" id="a-email" type="email" placeholder="alex@email.com" required autocomplete="email"></div>
-<div class="fg"><label class="fl" for="a-thresh">Alert when bid reaches (USD)</label><input class="fi" id="a-thresh" type="number" placeholder="115000"></div>
+<div class="fg"><label class="fl" for="a-thresh">Alert price (US$)</label><input class="fi" id="a-thresh" type="number" placeholder="115000"></div>
 <button class="btn btn-gold fsub" onclick="submitForm('alertModal','a-email','191504531703465595')">Activate Live Alerts &#8594;</button>
 </div>
 <div class="fsucc" id="alertModalSucc"><div class="fsucc-icon">&#128276;</div><h3>Alert set!</h3><p>We'll email you when there's news on this car.</p></div>
@@ -823,7 +830,7 @@ window.addEventListener('load',function(){setTimeout(loadAds,6000);});})();
 <p class="modal-sub">Tell us what you need and we'll help you find an independent collector-car lender. We reply within 24 hours.</p>
 <div class="fg"><label class="fl" for="f-name">Full name</label><input class="fi" id="f-name" type="text" placeholder="Alex Johnson" autocomplete="name"></div>
 <div class="fg"><label class="fl" for="f-email">Email *</label><input class="fi" id="f-email" type="email" placeholder="alex@email.com" required autocomplete="email"></div>
-<div class="fg"><label class="fl" for="f-amt">Loan amount needed (USD)</label><input class="fi" id="f-amt" type="number" placeholder="85000"></div>
+<div class="fg"><label class="fl" for="f-amt">Loan amount needed (US$)</label><input class="fi" id="f-amt" type="number" placeholder="85000"></div>
 <button class="btn btn-gold fsub" onclick="submitForm('financeModal','f-email','191504542484923534')">Request financing quote &#8594;</button>
 </div>
 <div class="fsucc" id="financeModalSucc"><div class="fsucc-icon">&#128179;</div><h3>Request sent!</h3><p>We'll email you within 24 hours with financing options.</p></div>
@@ -839,7 +846,7 @@ window.addEventListener('load',function(){setTimeout(loadAds,6000);});})();
 <p class="modal-sub">Agreed-value coverage options for collector cars. We'll help you find an independent specialist insurer within 24 hours.</p>
 <div class="fg"><label class="fl" for="i-name">Full name</label><input class="fi" id="i-name" type="text" placeholder="Alex Johnson" autocomplete="name"></div>
 <div class="fg"><label class="fl" for="i-email">Email *</label><input class="fi" id="i-email" type="email" placeholder="alex@email.com" required autocomplete="email"></div>
-<div class="fg"><label class="fl" for="i-val">Agreed value (USD)</label><input class="fi" id="i-val" type="number" placeholder="112500"></div>
+<div class="fg"><label class="fl" for="i-val">Agreed value (US$)</label><input class="fi" id="i-val" type="number" placeholder="112500"></div>
 <button class="btn btn-gold fsub" onclick="submitForm('insureModal','i-email','191504542484923534')">Get free quote &#8594;</button>
 </div>
 <div class="fsucc" id="insureModalSucc"><div class="fsucc-icon">&#128737;</div><h3>Quote requested!</h3><p>We'll email you within 24 hours with next steps for your agreed-value quote.</p></div>
@@ -883,10 +890,10 @@ window.addEventListener('load',function(){setTimeout(loadAds,6000);});})();
 <div class="modal-box" style="max-width:620px">
 <button class="modal-x" onclick="closeModal('privacyModal')" aria-label="Close">&#10005;</button>
 <h2 class="modal-title" id="priv-title">Privacy Policy</h2>
-<p style="font-size:12px;color:var(--muted2);margin-bottom:20px">Last updated: July 2026</p>
+<p style="font-size:12px;color:var(--muted2);margin-bottom:20px">Last updated: December 2026</p>
 <div style="color:var(--muted);line-height:1.8;font-size:14px;display:flex;flex-direction:column;gap:16px">
-<p><strong style="color:var(--text)">Data we collect:</strong> Name, email, and payment details provided when registering, bidding, or listing. Payment processing handled securely via Stripe &#8212; we never store card details.</p>
-<p><strong style="color:var(--text)">Email communications:</strong> We use MailerLite to send transactional and marketing emails. You may unsubscribe at any time via the link in any email.</p>
+<p><strong style="color:var(--text)">Data we collect:</strong> Name, email, and payment details provided when registering, making an offer, or listing. Payment processing handled securely via Stripe &#8212; we never store card details.</p>
+<p><strong style="color:var(--text)">Email communications:</strong> We use MailerLite to send emails. On the List your car form, we only add you to our newsletter if you tick the newsletter box, and we record the date and time you agreed. You may unsubscribe at any time via the link in any email.</p>
 <p><strong style="color:var(--text)">Analytics:</strong> We use Google Analytics 4 to understand site usage. No personal data is sold to third parties.</p>
 <p><strong style="color:var(--text)">Payments:</strong> Classic Flips does not hold or process buyer funds for vehicle sales. Buyers and sellers pay each other directly, and we recommend a licensed escrow service such as Escrow.com.</p>
 <p><strong style="color:var(--text)">Contact:</strong> <a href="mailto:hello@classicflips.com" style="color:var(--gold);text-decoration:underline">hello@classicflips.com</a> &#183; Chilliwack, BC, Canada</p>
@@ -901,8 +908,10 @@ window.addEventListener('load',function(){setTimeout(loadAds,6000);});})();
 <p style="font-size:12px;color:var(--muted2);margin-bottom:20px">Last updated: December 2026</p>
 <div style="color:var(--muted);line-height:1.8;font-size:14px;display:flex;flex-direction:column;gap:14px">
 <p><strong style="color:var(--text)">Platform fee:</strong> Standard 4% platform fee on successful sales, or 2.5% for active Pro members. No listing fee applies.</p>
+<p><strong style="color:var(--text)">Currency:</strong> Prices and fees are in US dollars (US$) unless a listing says otherwise. Converted prices are estimates and may change with exchange rates. The final sale is completed in the listing currency.</p>
+<p><strong style="color:var(--text)">Flip Score:</strong> Informational only. Not a guarantee of value or profit.</p>
 <p><strong style="color:var(--text)">Listings:</strong> All information provided must be accurate. Classic Flips reserves the right to remove listings that violate our guidelines or contain false information.</p>
-<p><strong style="color:var(--text)">Offers and bids:</strong> An offer or bid sent through Classic Flips is passed to the seller and is not binding. A sale is agreed only when the buyer and seller confirm it in writing.</p>
+<p><strong style="color:var(--text)">Offers:</strong> An offer sent through Classic Flips is passed to the seller and is not binding. A sale is agreed only when the buyer and seller confirm it in writing.</p>
 <p><strong style="color:var(--text)">Commission on introduced buyers:</strong> When we pass a buyer&#8217;s name, contact details or offer to a seller, we confirm the introduction by email to both. If the seller sells the vehicle to that buyer within 12 months after the introduction, the seller owes the platform fee (4%, or 2.5% for active Pro members; dealer partners pay their agreed rate). This applies even if the listing has been removed or cancelled, and however the sale happens: through Classic Flips, privately, in person or on another website. Sellers must not arrange a sale to avoid the fee, for example by delaying it past 12 months or selling through another person. Sellers must tell us by email within 3 business days of a sale and pay the fee within 7 days of closing. Sales to buyers we did not introduce owe nothing.</p>
 <p><strong style="color:var(--text)">Buyers:</strong> Buyers never pay Classic Flips a fee. If you contact a seller you found on Classic Flips, please do so through us so the introduction is recorded.</p>
 <p><strong style="color:var(--text)">Payments and title:</strong> Classic Flips is a listing marketplace and does not hold buyer funds or verify vehicle title. Buyers and sellers complete payment and title transfer directly and are responsible for checking title, ownership and condition. We recommend a licensed escrow service such as Escrow.com and an independent inspection.</p>
@@ -921,25 +930,33 @@ window.addEventListener('load',function(){setTimeout(loadAds,6000);});})();
 </div>
 <div id="proModalForm">
 <h2 class="modal-title" id="pro-title">Upgrade to Pro</h2>
-<p class="modal-sub">Reduced fee of 2.5% (vs 4%), early auction access, full Flip Score history, priority email support. Cancel anytime.</p>
+<p class="modal-sub">Reduced fee of 2.5% (vs 4%), early access to new listings, full Flip Score history, priority email support. Cancel anytime.</p>
 <div style="background:var(--green3);border:1px solid rgba(34,197,94,.2);border-radius:10px;padding:16px;margin-bottom:20px">
   <div style="font-size:13px;color:var(--green2);font-weight:700;margin-bottom:8px">&#10003; What you get on Pro</div>
   <div style="font-size:13px;color:var(--muted);line-height:1.9">
-    24h early auction access &#183; 2.5% seller fee &#183; Full Flip Score history<br>
+    24h early access to new listings &#183; 2.5% seller fee &#183; Full Flip Score history<br>
     Priority help arranging inspections &#183; Priority email support
   </div>
 </div>
 <div style="background:linear-gradient(135deg,rgba(201,168,76,.12),rgba(201,168,76,.05));border:1px solid var(--brd);border-radius:10px;padding:16px;margin-bottom:24px;display:flex;justify-content:space-between;align-items:center">
   <div>
     <div style="font-size:11px;color:var(--muted);text-transform:uppercase;letter-spacing:.08em">Membership</div>
-    <div style="font-family:var(--serif);font-size:28px;font-weight:700;color:var(--gold)">$49<span style="font-size:14px;font-weight:400;color:var(--muted)">/mo</span></div>
+    <div style="font-family:var(--serif);font-size:28px;font-weight:700;color:var(--gold)">US$49<span style="font-size:14px;font-weight:400;color:var(--muted)">/month</span></div>
   </div>
   <div style="text-align:right;font-size:12px;color:var(--muted)">Cancel anytime<br>No contract</div>
+</div>
+<div style="border:1px solid var(--brd2);border-radius:10px;padding:16px;margin-bottom:20px;font-size:13px;color:var(--muted);line-height:1.6">
+  <div style="font-weight:700;color:var(--text);margin-bottom:8px">Example: you sell a car for US$55,000</div>
+  <div style="display:flex;justify-content:space-between"><span>Standard fee (4%)</span><span>US$2,200</span></div>
+  <div style="display:flex;justify-content:space-between"><span>Pro fee (2.5%)</span><span>US$1,375</span></div>
+  <div style="display:flex;justify-content:space-between;color:var(--green2);font-weight:700;border-top:1px solid var(--brd2);margin-top:6px;padding-top:6px"><span>You save</span><span>US$825</span></div>
+  <div style="font-size:12px;margin-top:6px">Before the US$49/month membership.</div>
 </div>
 <div class="fg"><label class="fl" for="pro-name">Full name</label><input class="fi" id="pro-name" type="text" placeholder="Alex Johnson" autocomplete="name"></div>
 <div class="fg"><label class="fl" for="pro-email">Email *</label><input class="fi" id="pro-email" type="email" placeholder="alex@email.com" required autocomplete="email"></div>
 <button class="btn btn-gold fsub" onclick="startProTrial()">Continue to secure checkout &#8594;</button>
-<p style="font-size:11px;color:var(--muted2);text-align:center;margin-top:12px">You'll finish on Stripe's secure checkout. Cancel anytime.</p>
+<p style="font-size:11px;color:var(--muted2);text-align:center;margin-top:12px">You'll finish on Stripe's secure checkout.</p>
+<p style="font-size:12px;color:var(--muted);text-align:center;margin-top:8px;line-height:1.6"><strong style="color:var(--text)">How to cancel Pro:</strong> email <a href="mailto:hello@classicflips.com?subject=Cancel%20Pro" style="color:var(--gold);text-decoration:underline">hello@classicflips.com</a> from the address you joined with and we'll stop future payments. No contract.</p>
 </div>
 <div class="fsucc" id="proModalSucc">
   <div class="fsucc-icon" style="background:linear-gradient(135deg,var(--gold),#8B6914)">&#11088;</div>
@@ -958,26 +975,30 @@ window.addEventListener('load',function(){setTimeout(loadAds,6000);});})();
 'use strict';
 
 // \u2500\u2500 CURRENCY \u2500\u2500
-var RATES = {USD:1,CAD:1.38,EUR:0.92,GBP:0.78,JPY:154.20,AUD:1.51};
-var CUR = {code:'USD',sym:'$'};
+// US$ is the base currency. Other currencies are only ever shown as a secondary "approx." amount.
+var RATES = {USD:1,CAD:1.38,EUR:0.92,GBP:0.78,AUD:1.51};
+var SYMS = {USD:'US$',CAD:'CA$',EUR:'\u20ac',GBP:'\u00a3',AUD:'A$'};
+var CUR = 'USD';
 
-function setCur(code,sym) {
-  CUR = {code:code,sym:sym};
-  document.getElementById('curSymbol').textContent = sym;
+function setCur(code) {
+  if (!RATES[code]) return;
+  CUR = code;
+  document.getElementById('curSymbol').textContent = SYMS[code];
   document.getElementById('curCode').textContent = code;
   document.querySelectorAll('.cur-opt').forEach(function(o) {
-    o.classList.toggle('active', o.textContent.includes(code));
+    o.classList.toggle('active', o.getAttribute('data-cur') === code);
   });
+  document.querySelectorAll('.fx-note').forEach(function(n) { n.style.display = code === 'USD' ? 'none' : 'block'; });
   document.getElementById('curDropdown').classList.remove('open');
   buildCards(curFilter);
   if (curCar) updateAucPrice(curCar.bid);
-  showToast(sym + ' ' + code + ' selected');
+  showToast(code === 'USD' ? 'Prices shown in US$' : 'Showing approx. ' + code + ' next to US$ prices');
 }
 
-function fmtPrice(usd) {
-  var v = Math.round(usd * RATES[CUR.code]);
-  if (CUR.code === 'JPY') return CUR.sym + v.toLocaleString();
-  return CUR.sym + v.toLocaleString();
+function fmtPrice(usd) { return 'US$' + Math.round(usd).toLocaleString('en-US'); }
+function fmtApprox(usd) {
+  if (CUR === 'USD') return '';
+  return 'approx. ' + SYMS[CUR] + Math.round(usd * RATES[CUR]).toLocaleString('en-US');
 }
 
 function toggleCur(e) {
@@ -991,8 +1012,8 @@ document.addEventListener('click', function() {
 
 // \u2500\u2500 CARS DATA \u2500\u2500
 var CARS = [
-  {id:'torino',name:'Ford Torino Fastback',sub:'1968 \u00b7 Ford \u00b7 Chilliwack, BC, Canada',country:'\ud83c\udde8\ud83c\udde6 Canadian Muscle \u00b7 Chilliwack, BC',tags:['68,000 km','351 Windsor V8','Flowmaster Exhaust','Grabber Green','BC Title'],bid:35145,bids:'Accepting bids now',time:'Open for bids',ts:'Reserve: C$48,500',badge:'new',specs:{'Engine':'351 Windsor V8','Exhaust':'Flowmaster','Mileage':'68,000 km','Colour':'Grabber Green','Title':'Clean BC title','Location':'Chilliwack, BC'},why:['Original-style fastback with a desirable 351 Windsor V8','68,000 km with a clean BC title','Price set by the seller\'s reserve; buyers outside Canada pay in their own currency'],sc:85,cat:'muscle',urg:false,desc:'A stunning survivor-quality 1968 Ford Torino Fastback in iconic Grabber Green. Powered by the legendary 351 Windsor V8 with Flowmaster exhaust \u2014 it sounds as good as it looks. Just 68,000 original kilometres. Clean BC title. One of the finest examples of late-60s American muscle available in Canada today.'},
-  {id:"dc10856",name:"Ford Model A Hot Rod",sub:"1930 \u00b7 Ford \u00b7 South Carolina, USA",country:"\ud83c\uddfa\ud83c\uddf8 Dealer partner \u00b7 South Carolina, USA",tags:["350 V8", "TH350 auto", "1,484 mi on build", "Clean title"],bid:50000,bids:'Dealer listing',time:'Available now',ts:'Classic Flips dealer partner',badge:'featured',sc:74,cat:'muscle',urg:false,dealer:true,photos:["https://imagescf.dealercenter.net/1024/768/202510-356a1278d73a428dbc5223021d0c2c27.jpg", "https://imagescf.dealercenter.net/1024/768/202510-c3cef813bfb5408194d1f25d22a364d1.jpg", "https://imagescf.dealercenter.net/1024/768/202510-0417cc70082d4f85a7fa5c86610b3928.jpg", "https://imagescf.dealercenter.net/1024/768/202510-2421ac5d52074011bbdebf390319d7b7.jpg", "https://imagescf.dealercenter.net/1024/768/202510-7bb1be3070ad4c4e85937ccd74c114d9.jpg", "https://imagescf.dealercenter.net/1024/768/202510-3d7fb35f44f34bb6985dda268063d340.jpg", "https://imagescf.dealercenter.net/1024/768/202510-fcc9e9ddfd784e069347da00035814f6.jpg", "https://imagescf.dealercenter.net/1024/768/202510-7e33da7c9e514403b39c9f46a7e31d59.jpg", "https://imagescf.dealercenter.net/1024/768/202510-3f0b24b890cc49f1a28c67fdb6e579db.jpg", "https://imagescf.dealercenter.net/1024/768/202510-3c9f4453575a4837a26d6fd99afe5323.jpg", "https://imagescf.dealercenter.net/1024/768/202510-f862e00410744b9aa9c72a8391a6f856.jpg", "https://imagescf.dealercenter.net/1024/768/202510-44c59be3581843459f3b2449642a4124.jpg", "https://imagescf.dealercenter.net/1024/768/202510-17112bad86384b01ad581dad366ad0bd.jpg", "https://imagescf.dealercenter.net/1024/768/202510-86035752fe2545f3a7d4120b98dbf0de.jpg", "https://imagescf.dealercenter.net/1024/768/202510-902802d9567c415fa75b742e52d151bb.jpg", "https://imagescf.dealercenter.net/1024/768/202510-0d11f58613db4a9da3a34caa9a298f69.jpg", "https://imagescf.dealercenter.net/1024/768/202510-9b37f2d1252f4442aa65f4f0308abea7.jpg", "https://imagescf.dealercenter.net/1024/768/202510-f118f8ee521d44fbb4b27a2e80eff450.jpg", "https://imagescf.dealercenter.net/1024/768/202510-bd82ad2f2d824684ac02238aabc78360.jpg", "https://imagescf.dealercenter.net/1024/768/202510-c39b2d613fb449828fa5b487ce992593.jpg"],specs:{"VIN": "Available on request", "Engine": "350 V8", "Transmission": "Automatic (TH350)", "Drivetrain": "RWD", "Mileage": "1,484 mi", "Title": "Clean title"},why:["Over $45k in documented build receipts", "Steel body hot rod with modern 350/TH350 drivetrain", "Asking price is at the top of the range for Model A street rods, which limits resale margin"],desc:"A well-built 1930 Ford Model A hot rod with a steel body and fiberglass front and rear fenders. 350 V8 with a TH350 automatic, '32 TCI frame, hairpin front suspension and a Ford 9-inch rear on coilovers. Custom gas tank, electric wipers, tilt column and radio, all gauges working. 1,484 miles on the build, over $45k in build receipts, runs and shifts great. Clean title."},
+  {id:'torino',name:'Ford Torino Fastback',sub:'1968 \u00b7 Ford \u00b7 Chilliwack, BC, Canada',country:'\ud83c\udde8\ud83c\udde6 Canadian Muscle \u00b7 Chilliwack, BC',tags:['68,000 km','351 Windsor V8 (swap)','Flowmaster Exhaust','Grabber Green','BC Title'],bid:39900,bids:'Accepting offers',time:'Available now',ts:'',badge:'new',specs:{'Engine':'351 Windsor V8 (engine swap)','Exhaust':'Flowmaster','Mileage':'68,000 km','Colour':'Grabber Green','Title':'Clean BC title','Location':'Chilliwack, BC'},why:['1968 fastback with a 351 Windsor V8 engine swap, so not the original engine','68,000 km with a clean BC title'],sc:85,cat:'muscle',urg:false,desc:'A 1968 Ford Torino Fastback in Grabber Green, fitted with a 351 Windsor V8 (engine swap, not the original engine) and a Flowmaster exhaust. 68,000 km. Clean BC title. Located in Chilliwack, BC.'},
+  {id:"dc10856",name:"Ford Model A Hot Rod",sub:"1930 \u00b7 Ford \u00b7 South Carolina, USA",country:"\ud83c\uddfa\ud83c\uddf8 Dealer partner \u00b7 South Carolina, USA",tags:["350 V8", "TH350 auto", "1,484 mi on build", "Clean title"],bid:50000,bids:'Dealer listing',time:'Available now',ts:'Classic Flips dealer partner',badge:'featured',sc:74,cat:'muscle',urg:false,dealer:true,photos:["https://imagescf.dealercenter.net/1024/768/202510-356a1278d73a428dbc5223021d0c2c27.jpg", "https://imagescf.dealercenter.net/1024/768/202510-c3cef813bfb5408194d1f25d22a364d1.jpg", "https://imagescf.dealercenter.net/1024/768/202510-0417cc70082d4f85a7fa5c86610b3928.jpg", "https://imagescf.dealercenter.net/1024/768/202510-2421ac5d52074011bbdebf390319d7b7.jpg", "https://imagescf.dealercenter.net/1024/768/202510-7bb1be3070ad4c4e85937ccd74c114d9.jpg", "https://imagescf.dealercenter.net/1024/768/202510-3d7fb35f44f34bb6985dda268063d340.jpg", "https://imagescf.dealercenter.net/1024/768/202510-fcc9e9ddfd784e069347da00035814f6.jpg", "https://imagescf.dealercenter.net/1024/768/202510-7e33da7c9e514403b39c9f46a7e31d59.jpg", "https://imagescf.dealercenter.net/1024/768/202510-3f0b24b890cc49f1a28c67fdb6e579db.jpg", "https://imagescf.dealercenter.net/1024/768/202510-3c9f4453575a4837a26d6fd99afe5323.jpg", "https://imagescf.dealercenter.net/1024/768/202510-f862e00410744b9aa9c72a8391a6f856.jpg", "https://imagescf.dealercenter.net/1024/768/202510-44c59be3581843459f3b2449642a4124.jpg", "https://imagescf.dealercenter.net/1024/768/202510-17112bad86384b01ad581dad366ad0bd.jpg", "https://imagescf.dealercenter.net/1024/768/202510-86035752fe2545f3a7d4120b98dbf0de.jpg", "https://imagescf.dealercenter.net/1024/768/202510-902802d9567c415fa75b742e52d151bb.jpg", "https://imagescf.dealercenter.net/1024/768/202510-0d11f58613db4a9da3a34caa9a298f69.jpg", "https://imagescf.dealercenter.net/1024/768/202510-9b37f2d1252f4442aa65f4f0308abea7.jpg", "https://imagescf.dealercenter.net/1024/768/202510-f118f8ee521d44fbb4b27a2e80eff450.jpg", "https://imagescf.dealercenter.net/1024/768/202510-bd82ad2f2d824684ac02238aabc78360.jpg", "https://imagescf.dealercenter.net/1024/768/202510-c39b2d613fb449828fa5b487ce992593.jpg"],specs:{"VIN": "Available on request", "Engine": "350 V8", "Transmission": "Automatic (TH350)", "Drivetrain": "RWD", "Mileage": "1,484 mi", "Title": "Clean title"},why:["Over US$45,000 in documented build receipts", "Steel body hot rod with modern 350/TH350 drivetrain", "Asking price is at the top of the range for Model A street rods, which limits resale margin"],desc:"A well-built 1930 Ford Model A hot rod with a steel body and fiberglass front and rear fenders. 350 V8 with a TH350 automatic, '32 TCI frame, hairpin front suspension and a Ford 9-inch rear on coilovers. Custom gas tank, electric wipers, tilt column and radio, all gauges working. 1,484 miles on the build, over US$45,000 in build receipts, runs and shifts great. Clean title."},
   {id:"dc10503",name:"Pontiac Parisienne",sub:"1968 \u00b7 Pontiac \u00b7 South Carolina, USA",country:"\ud83c\uddfa\ud83c\uddf8 Dealer partner \u00b7 South Carolina, USA",tags:["327 V8", "TH400 auto", "51,678 mi", "Matching numbers"],bid:20000,bids:'Dealer listing',time:'Available now',ts:'Classic Flips dealer partner',badge:'dealer',sc:72,cat:'muscle',urg:false,dealer:true,photos:["https://imagescf.dealercenter.net/1024/768/202503-1000494c15ad472a99e209362a8dd0cc.jpg", "https://imagescf.dealercenter.net/1024/768/202503-8b628798d24d44fe9f36ce0a30c104ab.jpg", "https://imagescf.dealercenter.net/1024/768/202503-acb081b488514c289eb835031171bf98.jpg", "https://imagescf.dealercenter.net/1024/768/202503-c3248ebff2a044c3a869ab325e189f8d.jpg", "https://imagescf.dealercenter.net/1024/768/202307-5ebd2a4e37b54fd780a35c3a72a56911.jpg", "https://imagescf.dealercenter.net/1024/768/202307-3b91d415cf1647a28450d565402df365.jpg", "https://imagescf.dealercenter.net/1024/768/202309-8e79df47c4344c88974c7712afa3ab21.jpg", "https://imagescf.dealercenter.net/1024/768/202503-3c216e6baa7e4accb0878c17752ed691.jpg", "https://imagescf.dealercenter.net/1024/768/202307-30483c22b9194fe295591bced7cd9ef7.jpg", "https://imagescf.dealercenter.net/1024/768/202309-7ec8940f0757441ea4b2491b4095948f.jpg", "https://imagescf.dealercenter.net/1024/768/202309-9e682ece21434fc6b861d89c1d43b77e.jpg", "https://imagescf.dealercenter.net/1024/768/202309-02e0099989f746fb9ef09f886ea1a527.jpg", "https://imagescf.dealercenter.net/1024/768/202411-f9ed5a34a7f54968bc9d31a1f05060b8.jpg", "https://imagescf.dealercenter.net/1024/768/202411-a882a4800c5a44e297e97da1028bead9.jpg", "https://imagescf.dealercenter.net/1024/768/202309-8e04fa90fa5642a0a971aac83618f83c.jpg", "https://imagescf.dealercenter.net/1024/768/202411-d7741ddce7ad4d84a2dd71f22ab644d8.jpg", "https://imagescf.dealercenter.net/1024/768/202411-e0ade0aea2814c9e81e73c1dfde8ad33.jpg", "https://imagescf.dealercenter.net/1024/768/202411-3064fd19d1ea40b287fa8a083d3244d6.jpg", "https://imagescf.dealercenter.net/1024/768/202411-c8bac8bf85f84f669e0e9f1057567444.jpg", "https://imagescf.dealercenter.net/1024/768/202411-bfc9160bfb58483dac968cb25f000191.jpg"],specs:{"VIN": "Available on request", "Engine": "327 V8 (Holley Sniper EFI)", "Transmission": "Automatic (TH400)", "Drivetrain": "RWD", "Mileage": "51,678 mi", "Title": "Ask dealer"},why:["Matching-numbers 327/TH400 with folder of documentation", "Recent upgrades: EFI, Vintage Air, front disc brakes", "Canadian-market Pontiac: rarer, but a smaller buyer pool than a US Impala"],desc:"A Canadian-market 1968 Pontiac Parisienne in red with a matching-numbers 327 and TH400. Holley Sniper fuel injection, TransGo shift kit, and it starts, runs, shifts and brakes excellent. Vintage Air blows ice cold, new front disc brake setup, aluminum radiator with electric fans, all gauges and lights working, hidden radio with amp. Comes with a folder of documentation and new rims and tires. Ask the dealer about title status."},
   {id:"dc11068",name:"Ford Mustang (EFI)",sub:"1966 \u00b7 Ford \u00b7 South Carolina, USA",country:"\ud83c\uddfa\ud83c\uddf8 Dealer partner \u00b7 South Carolina, USA",tags:["289 V8 EFI", "AOD auto", "2,640 mi", "Clean title"],bid:25000,bids:'Dealer listing',time:'Available now',ts:'Classic Flips dealer partner',badge:'dealer',sc:76,cat:'muscle',urg:false,dealer:true,photos:["https://imagescf.dealercenter.net/1024/768/202610-a1b7097a7f504db98571610c60a7d287.jpg", "https://imagescf.dealercenter.net/1024/768/202610-0d55078d7896408686d7caff227c29d8.jpg", "https://imagescf.dealercenter.net/1024/768/202610-b0a2bb052eb0455a91cfd5704dbd4f29.jpg", "https://imagescf.dealercenter.net/1024/768/202610-ecce246169654853baf41bc81d82cd7b.jpg", "https://imagescf.dealercenter.net/1024/768/202610-5bde6f82e68e490f8d63809a0abceee0.jpg", "https://imagescf.dealercenter.net/1024/768/202610-c15dd74c90bb4cd0915bac79802fc638.jpg", "https://imagescf.dealercenter.net/1024/768/202610-b2e916b3d0a14e40b2cd17266d94acf6.jpg", "https://imagescf.dealercenter.net/1024/768/202610-ae5f315024dc4a2d910b286235f1207c.jpg", "https://imagescf.dealercenter.net/1024/768/202610-89caff33b9b34909aaeba72478395160.jpg", "https://imagescf.dealercenter.net/1024/768/202610-b81ce0c458234192863944a9a5252854.jpg", "https://imagescf.dealercenter.net/1024/768/202610-a2181a025557444a917bb2968a91d857.jpg", "https://imagescf.dealercenter.net/1024/768/202610-cdb8988b26d84de3a1d1253ab0b9dda5.jpg", "https://imagescf.dealercenter.net/1024/768/202610-d087970e10c144359bbf932e25faca07.jpg", "https://imagescf.dealercenter.net/1024/768/202610-198fb3dd43c14fcc98b77b32fa20d646.jpg", "https://imagescf.dealercenter.net/1024/768/202610-7b2ca41e28474fc28b7b1a336d8fb570.jpg", "https://imagescf.dealercenter.net/1024/768/202610-e22fc0debfa3410d8463868f3d515e84.jpg", "https://imagescf.dealercenter.net/1024/768/202610-85121f0477f34adc87465e9d3415b711.jpg", "https://imagescf.dealercenter.net/1024/768/202610-5e5825054bc14d9f947795c09a276f1e.jpg"],specs:{"VIN": "Available on request", "Engine": "289 V8 (Go-EFI fuel injection)", "Transmission": "Automatic (AOD)", "Drivetrain": "RWD", "Mileage": "2,640 mi", "Title": "Clean title"},why:["EFI, A/C, power disc brakes: easy to drive and enjoy", "Rust-free California car, clean underneath", "Driver-quality paint with some cracks"],desc:"A 1966 Ford Mustang that runs and shifts great, with Go-EFI fuel injection and an AOD automatic. Power steering, power brakes with front discs, A/C, aluminum radiator and electric fans, Dakota Digital gauges and an in-tank EFI fuel pump. Bluetooth retro-style radio with amp and sub, fob door locks. A California car, very clean underneath. Driver-quality paint with a few cracks. Clean title."},
   {id:"dc11064",name:"Chevrolet Bel Air (LS swap)",sub:"1954 \u00b7 Chevrolet \u00b7 South Carolina, USA",country:"\ud83c\uddfa\ud83c\uddf8 Dealer partner \u00b7 South Carolina, USA",tags:["5.3 LS V8", "4L60E auto", "12,345 mi", "Clean title"],bid:30000,bids:'Dealer listing',time:'Available now',ts:'Classic Flips dealer partner',badge:'dealer',sc:73,cat:'muscle',urg:false,dealer:true,photos:["https://imagescf.dealercenter.net/1024/768/202610-3b2f4fc009cd441e91734e8ffcecca01.jpg", "https://imagescf.dealercenter.net/1024/768/202610-d2026f7dcaf44036ac4e273caa165e62.jpg", "https://imagescf.dealercenter.net/1024/768/202610-03801a4cd9ef4fe3978bfe30c3aca3fe.jpg", "https://imagescf.dealercenter.net/1024/768/202610-c967a3d8bb7a465ea94179dacd5d6757.jpg", "https://imagescf.dealercenter.net/1024/768/202610-a065c9e01b204db99427778963ceab6c.jpg", "https://imagescf.dealercenter.net/1024/768/202610-2f55ec4dc6ab4d9da76662e5286adb43.jpg", "https://imagescf.dealercenter.net/1024/768/202610-79184ff353614860ab754d947631a449.jpg", "https://imagescf.dealercenter.net/1024/768/202610-90c00c91751c4ce2a6ceaeda8dc385cd.jpg", "https://imagescf.dealercenter.net/1024/768/202610-04dc973dcc824842b400d0b519b3849c.jpg", "https://imagescf.dealercenter.net/1024/768/202610-e4869663816542eead7e21fe437cb867.jpg", "https://imagescf.dealercenter.net/1024/768/202610-34dcf1366f7d44d9b6cbf009bb4337dc.jpg", "https://imagescf.dealercenter.net/1024/768/202610-04ed3198620341d3987b4e12430a6d35.jpg", "https://imagescf.dealercenter.net/1024/768/202610-6069e1d902194c60bcb80a8caccf0bae.jpg", "https://imagescf.dealercenter.net/1024/768/202610-541126f3f04f49129be9e95b114db515.jpg", "https://imagescf.dealercenter.net/1024/768/202610-10b69cea410a47d695c6fe838716a38f.jpg", "https://imagescf.dealercenter.net/1024/768/202610-963dc7c1850b4076afcf7305bff41a2e.jpg", "https://imagescf.dealercenter.net/1024/768/202610-989cf4199a25498587678fbed15a60c5.jpg", "https://imagescf.dealercenter.net/1024/768/202610-180430cf619445f9b90a888edcb7262c.jpg"],specs:{"VIN": "Available on request", "Engine": "5.3L V8 (LS swap)", "Transmission": "Automatic (4L60E)", "Drivetrain": "RWD", "Mileage": "12,345 mi", "Title": "Clean title"},why:["LS swap with modern suspension and brakes", "Early-'50s Chevy body with a reliable drivetrain", "Body has a few imperfections; driver quality, not show quality"],desc:"A 1954 Chevrolet Bel Air with a 5.3 LS swap and 4L60E automatic that starts, runs and shifts great. Mustang II tubular front suspension, 8.2 10-bolt rear on coilovers, power rack-and-pinion steering and power disc/drum brakes. The body looks good with a few imperfections. A driver-quality car. Clean title."},
@@ -1018,7 +1039,7 @@ CARS.forEach(function(c) { END_TIMES[c.id] = Date.now() + parseTimeLeft(c.time) 
 var countdownTimer = null;
 CARS.forEach(function(c){ (c.photos||[]).forEach(function(u,i){ PHOTOS_EXTRA[c.id+i]=imgSize(u,1600,1200); }); });
 function formatCountdown(ms) {
-  if (ms <= 0) return 'Auction ended';
+  if (ms <= 0) return 'Listing ended';
   var s = Math.floor(ms / 1000);
   var d = Math.floor(s / 86400); s -= d * 86400;
   var h = Math.floor(s / 3600); s -= h * 3600;
@@ -1146,6 +1167,8 @@ function mlSubscribe(groupId, email, extra) {
   try {
     fetch('https://assets.mailerlite.com/jsonp/' + ML_ACCOUNT + '/forms/' + formId + '/subscribe', {method: 'POST', mode: 'no-cors', body: body}).catch(function(){});
   } catch (e) {}
+}
+function trackLead(groupId) {
   try { if (window.gtag) gtag('event', 'generate_lead', {form_group: groupId}); } catch (e) {}
 }
 function formDetails(modalId) {
@@ -1153,7 +1176,7 @@ function formDetails(modalId) {
   if (!box) return {};
   var name = '', parts = [];
   box.querySelectorAll('input,select,textarea').forEach(function(el) {
-    if (!el.value || el.type === 'email' || (el.type === 'checkbox' && !el.checked)) return;
+    if (!el.value || el.type === 'email' || el.classList.contains('news-chk') || (el.type === 'checkbox' && !el.checked)) return;
     var lab = box.querySelector('label[for="' + el.id + '"]');
     var key = lab ? lab.textContent.replace('*','').trim() : el.id;
     if (/name/i.test(key) && !name) name = el.value.trim();
@@ -1216,7 +1239,13 @@ function submitForm(modalId, emailId, groupId) {
   var details = formDetails(modalId);
   var btn = form ? form.querySelector('button[onclick^="submitForm"]') : null;
   if (btn) { btn.disabled = true; btn.dataset.label = btn.textContent; btn.textContent = 'Sending\u2026'; }
-  if (groupId) mlSubscribe(groupId, email, details);
+  // A form with a newsletter box only subscribes when the box is ticked. The choice and time are stored with the lead.
+  var news = form ? form.querySelector('.news-chk') : null;
+  if (news) {
+    details.details = 'Newsletter consent: ' + (news.checked ? 'YES' : 'NO') + ' at ' + new Date().toISOString() + ' | ' + details.details;
+  }
+  if (groupId && (!news || news.checked)) mlSubscribe(groupId, email, details);
+  if (groupId) trackLead(groupId);
   sendLead(email, details, modalId).then(function(ok) {
     if (btn) { btn.disabled = false; btn.textContent = btn.dataset.label; }
     if (!ok) { leadFailed(); return; }
@@ -1224,9 +1253,7 @@ function submitForm(modalId, emailId, groupId) {
     if (succ) succ.style.display = 'block';
     var conf = document.getElementById('bidEmailConf');
     if (conf) conf.textContent = email;
-    var sellConf = document.getElementById('sellEmailConf');
-    if (sellConf) sellConf.textContent = email;
-    showToast('\u2713 Sent! Kam will reply by email.', true);
+    showToast('\u2713 Sent! We\u2019ll reply by email.', true);
   });
 }
 
@@ -1235,6 +1262,7 @@ function subEmail(e) {
   var email = document.getElementById('emailInp').value.trim();
   if (!email) return;
   mlSubscribe('191504531703465595', email, {details: 'early access signup'});
+  trackLead('191504531703465595');
   sendLead(email, {details: 'Newsletter / early access signup'}, 'signupModal').then(function(ok) {
     if (!ok) { leadFailed(); return; }
     document.getElementById('emailOk').style.display = 'block';
@@ -1264,6 +1292,7 @@ function showToast(msg, success) {
 
 // \u2500\u2500 GAUGE SVG \u2500\u2500
 function makeGaugeSVG(score) {
+  if (!score) return '<svg class="gauge-svg" width="48" height="48" viewBox="0 0 48 48"><circle class="gauge-bg" cx="24" cy="24" r="20"/></svg><div class="gauge-num" style="color:#8A9E8D" title="Not scored yet">\u2014</div>';
   var r = 20, circ = 125.66;
   var offset = circ - (score / 100) * circ;
   var color = score >= 80 ? '#22C55E' : score >= 60 ? '#C9A84C' : '#EF4444';
@@ -1277,6 +1306,7 @@ function makeGaugeSVG(score) {
 }
 
 function scoreDesc(sc) {
+  if (!sc) return 'Not scored yet';
   if (sc >= 85) return 'Strong flip potential \u2014 buy signal';
   if (sc >= 70) return 'Good value \u2014 solid upside';
   if (sc >= 55) return 'Fair market \u2014 limited flip upside';
@@ -1284,6 +1314,7 @@ function scoreDesc(sc) {
 }
 
 function scoreColor(sc) {
+  if (!sc) return '#8A9E8D';
   if (sc >= 85) return '#22C55E';
   if (sc >= 70) return '#C9A84C';
   return '#EF4444';
@@ -1316,7 +1347,7 @@ function buildCards(filter) {
     card.className = 'card';
     card.setAttribute('tabindex','0');
     card.setAttribute('role','listitem');
-    card.setAttribute('aria-label', c.name + (c.badge === 'demo' ? ' example listing ' : ' starting bid ') + fmtPrice(c.bid));
+    card.setAttribute('aria-label', c.name + (c.badge === 'demo' ? ' example listing ' : ' ' + 'asking price ') + fmtPrice(c.bid));
     card.onclick = function() { openCar(c); };
     card.onkeydown = function(e) { if (e.key === 'Enter') openCar(c); };
     var tags = (c.tags||[]).slice(0,4).map(function(t) {
@@ -1340,7 +1371,7 @@ function buildCards(filter) {
         '<div class="card-name">' + c.name + '</div>' +
         '<div class="card-tags">' + tags + '</div>' +
         '<div class="card-foot">' +
-          '<div><div class="card-bid-label">' + (c.badge === 'demo' ? 'Example value' : (c.dealer ? 'Asking price' : 'Starting bid')) + '</div><div class="card-bid" data-usd="' + c.bid + '">' + fmtPrice(c.bid) + '</div><div class="card-bids">' + (c.bids||'') + '</div></div>' +
+          '<div><div class="card-bid-label">' + (c.badge === 'demo' ? 'Example value' : 'Asking price') + '</div><div class="card-bid" data-usd="' + c.bid + '">' + fmtPrice(c.bid) + '</div>' + (CUR === 'USD' ? '' : '<div class="fx-approx">' + fmtApprox(c.bid) + '</div>') + '<div class="card-bids">' + (c.bids||'') + '</div></div>' +
           '<div class="card-time"><div class="card-time-val">' + (c.time||'') + '</div><div class="card-time-label">' + (c.ts||'') + '</div></div>' +
         '</div>' +
       '</div>';
@@ -1372,7 +1403,7 @@ function openCar(car) {
   startCountdown(car);
   // Score
   var sc = car.sc || 0;
-  var sn = document.getElementById('aucScoreNum'); if (sn) { sn.textContent = sc; sn.style.color = scoreColor(sc); }
+  var sn = document.getElementById('aucScoreNum'); if (sn) { sn.textContent = sc || '\u2014'; sn.style.color = scoreColor(sc); }
   var sd = document.getElementById('aucScoreDesc'); if (sd) sd.textContent = scoreDesc(sc);
   var wy = document.getElementById('aucWhy'); if (wy) { wy.innerHTML = ''; (car.why||[]).forEach(function(w){ var li = document.createElement('li'); li.textContent = w; wy.appendChild(li); }); }
   var sp = document.getElementById('aucSpecs'); if (sp) { sp.innerHTML = ''; var spc = car.specs || {}; Object.keys(spc).forEach(function(k){ var d = document.createElement('div'); d.innerHTML = '<div style="color:var(--muted2);font-size:11px;text-transform:uppercase;letter-spacing:.06em"></div><div style="color:var(--text)"></div>'; d.children[0].textContent = k; d.children[1].textContent = spc[k]; sp.appendChild(d); }); }
@@ -1380,13 +1411,11 @@ function openCar(car) {
   var demoBanner = document.getElementById('demoBanner');
   if (demoBanner) demoBanner.style.display = car.badge === 'demo' ? 'block' : 'none';
   var isDemo = car.badge === 'demo';
-  var pl = document.getElementById('aucPriceLabel'); if (pl) pl.textContent = isDemo ? 'Example value' : (car.dealer ? 'Asking price' : 'Starting bid');
-  var btl = document.getElementById('bid-title'); if (btl) btl.textContent = car.dealer ? 'Make an offer' : 'Place a bid';
-  var bsub = document.getElementById('bidSub'); if (bsub) bsub.textContent = car.dealer ? 'Send your offer or question and we\u2019ll pass it to the dealer.' : 'Register your bid and we\u2019ll email you with next steps and any updates on this auction.';
-  var bsb = document.getElementById('bidSubmitBtn'); if (bsb) bsb.textContent = car.dealer ? 'Send offer \u2192' : 'Place bid \u2192';
-  var bam = document.querySelector('label[for="b-amt"]'); if (bam) bam.textContent = car.dealer ? 'Your offer (USD)' : 'Maximum bid (USD)';
+  var pl = document.getElementById('aucPriceLabel'); if (pl) pl.textContent = isDemo ? 'Example value' : 'Asking price';
+  var btl = document.getElementById('bid-title'); if (btl) btl.textContent = 'Make an offer';
+  var bsub = document.getElementById('bidSub'); if (bsub) bsub.textContent = 'Send your offer or question and we\u2019ll pass it to the ' + (car.dealer ? 'dealer.' : 'seller.');
   var bb = document.getElementById('aucBidBtn');
-  if (bb) { bb.textContent = isDemo ? 'List your real car free' : (car.dealer ? 'Make an offer or ask a question' : 'Place a bid \u2014 free to join'); bb.onclick = function() { openModal(isDemo ? 'sellModal' : 'bidModal'); }; }
+  if (bb) { bb.textContent = isDemo ? 'List your real car free' : 'Make an offer or ask a question'; bb.onclick = function() { openModal(isDemo ? 'sellModal' : 'bidModal'); }; }
   var ab = document.getElementById('aucAlertBtn'); if (ab) ab.style.display = isDemo ? 'none' : '';
   var descEl = document.getElementById('aucDesc');
   if (descEl) descEl.textContent = car.desc || 'A rare opportunity to acquire one of the finest examples available on the global market.';
@@ -1430,6 +1459,8 @@ function openCar(car) {
 function updateAucPrice(usd) {
   var el = document.getElementById('aucPrice');
   if (el) el.textContent = fmtPrice(usd);
+  var ap = document.getElementById('aucApprox');
+  if (ap) { ap.textContent = fmtApprox(usd); ap.style.display = CUR === 'USD' ? 'none' : 'block'; }
 }
 
 // \u2500\u2500 DEFAULT AUCTION CAR \u2500\u2500
@@ -1519,14 +1550,14 @@ function sendAiMsg() {
 var AI_FAQ = [
   [/fee|commission|cost|price|charge|percent|%/i, "Listing is free. We charge 4% only when your car sells (2.5% for Pro members). Buyers pay zero fees."],
   [/list|sell|consign|my car|submit/i, "Tap \"List your car\" at the top, enter the make, model and your email, and we'll follow up within 24 hours for photos and details. It's free to list."],
-  [/pro|member|subscription|49/i, "Pro is $49/month: a 2.5% seller fee instead of 4%, 24h early access to new auctions, full Flip Score history and priority help arranging inspections."],
+  [/pro|member|subscription|49/i, "Pro is US$49/month: a 2.5% seller fee instead of 4%, 24h early access to new listings, full Flip Score history and priority help arranging inspections. To cancel, email hello@classicflips.com."],
   [/escrow|pay|safe|secure|fund|trust|scam/i, "Buyer and seller pay each other directly. We don't hold funds, so we strongly recommend using a licensed escrow service such as Escrow.com and checking the title before paying."],
-  [/flip score|score|ai/i, "The AI Flip Score is an automated 0 to 100 estimate of flip potential. It is not an appraisal, so always inspect before you buy."],
-  [/bid|buy|auction|win/i, "Open any listing and tap \"Place a bid\". It's free to join, and we'll email you with next steps."],
+  [/flip score|score|ai/i, "The AI Flip Score is an automated 0 to 100 estimate of flip potential. Informational only. Not a guarantee of value or profit. Always inspect before you buy."],
+  [/bid|offer|buy|auction|win/i, "Open any listing and tap \"Make an offer or ask a question\". It's free, and we'll pass it to the seller and email you with next steps."],
   [/ship|transport|deliver/i, "Use \"Shipping quote\" on any listing and we'll help you get quotes from independent carriers."],
   [/finance|loan|credit/i, "Use \"Finance\" on any listing and we'll point you to independent lenders. Their terms apply."],
   [/inspect/i, "Use \"Book inspection\" on any listing and we'll email you within 24 hours to help arrange an independent inspection."],
-  [/currenc|usd|cad|eur|gbp|jpy|aud/i, "Prices can be shown in USD, CAD, EUR, GBP, JPY or AUD. Use the currency menu in the top bar."],
+  [/currenc|usd|cad|eur|gbp|aud/i, "All prices are in US dollars (US$). Use the currency menu in the top bar to also see an approximate amount in CAD, EUR, GBP or AUD. Converted prices are estimates and may change with exchange rates. The final sale is completed in the listing currency."],
   [/demo|example|real/i, "Every car on Classic Flips is a real car for sale, listed by its owner or a dealer partner."]
 ];
 function localAnswer(q) {
@@ -1625,6 +1656,7 @@ function startProTrial() {
   if (succ) succ.style.display = 'block';
   // Subscribe to Pro group in MailerLite
   mlSubscribe('191504534757966972', email.value.trim(), formDetails('proModal'));
+  trackLead('191504534757966972');
   sendLead(email.value.trim(), formDetails('proModal'), 'proModal');
   // Redirect to Stripe after 1.5s
   setTimeout(function() {
