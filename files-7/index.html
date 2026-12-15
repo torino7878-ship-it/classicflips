@@ -677,7 +677,7 @@ window.addEventListener('load',function(){setTimeout(loadAds,6000);});})();
         </button>
         <button class="p-link" onclick="goStripe('featured')" style="border-top:1px solid var(--brd2);margin-top:8px;padding-top:12px">
           <svg class="p-link-icon" viewBox="0 0 20 20" fill="none"><path d="M10 2l2 6h6l-5 4 2 6-5-4-5 4 2-6-5-4h6z" stroke="#C9A84C" stroke-width="1.3" stroke-linejoin="round"/></svg>
-          Featured Listing &#8212; $29
+          Featured Listing &#8212; US$29/month
         </button>
         <button class="p-link" onclick="openModal('inspectModal')">
           <svg class="p-link-icon" viewBox="0 0 20 20" fill="none"><circle cx="9" cy="9" r="6" stroke="#C9A84C" stroke-width="1.3"/><path d="M13.5 13.5l3 3" stroke="#C9A84C" stroke-width="1.3" stroke-linecap="round"/></svg>
@@ -1243,8 +1243,8 @@ function subEmail(e) {
 }
 
 var STRIPE_LINKS = {
-  pro: 'https://buy.stripe.com/6oUaEXgt3gHH9Ax0Lm3ZK00',
-  featured: 'https://buy.stripe.com/bJe4gz1y93UVdQN8dO3ZK01'
+  pro: 'https://buy.stripe.com/dRm5kD7WxgHHdQNcu43ZK0a',
+  featured: 'https://buy.stripe.com/4gM9AT2CdezzfYV2Tu3ZK0b'
 };
 function goStripe(plan) {
   var link = STRIPE_LINKS[plan] || STRIPE_LINKS.pro;
