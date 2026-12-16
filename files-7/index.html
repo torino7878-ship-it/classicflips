@@ -234,17 +234,20 @@ img{display:block}
 .footer-bot{max-width:1200px;margin:0 auto;padding-top:28px;border-top:1px solid var(--brd2);display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;font-size:12px;color:var(--muted2)}
 
 /* \2500 \2500  AUCTION PAGE \2500 \2500  */
-.auc-gallery{height:440px;overflow:hidden;background:var(--s1);position:relative}
-.auc-main-img{width:100%;height:100%;object-fit:cover;object-position:center;display:block}
+.auc-gallery{height:clamp(440px,66vh,640px);overflow:hidden;background:var(--s1);position:relative}
+.auc-main-img{position:relative;z-index:1;width:100%;height:100%;object-fit:contain;object-position:center;display:block}
+.auc-bg{position:absolute;inset:-40px;width:calc(100% + 80px);height:calc(100% + 80px);object-fit:cover;filter:blur(28px) brightness(.5);pointer-events:none}
 
 .auc-overlay{position:absolute;inset:0;background:linear-gradient(180deg,transparent 60%,rgba(9,9,11,.6) 100%);pointer-events:none}
 .auc-nav{position:absolute;top:50%;transform:translateY(-50%);width:48px;height:48px;border-radius:50%;border:1px solid rgba(255,255,255,.25);background:rgba(9,9,11,.65);color:#fff;display:flex;align-items:center;justify-content:center;cursor:pointer;z-index:2;padding:0;transition:background .2s,color .2s}
 .auc-nav:hover,.auc-nav:focus-visible{background:var(--gold);color:#09090A}
 .auc-prev{left:16px}.auc-next{right:16px}
 .auc-count{position:absolute;right:16px;bottom:14px;z-index:2;background:rgba(9,9,11,.65);color:#fff;font-size:13px;padding:4px 10px;border-radius:12px}
+@media(max-width:700px){.auc-gallery{height:min(84vw,440px)!important}.auc-nav{width:42px;height:42px}.auc-prev{left:10px}.auc-next{right:10px}}
 .auc-gallery.single .auc-nav,.auc-gallery.single .auc-count{display:none}
 .auc-thumbs{display:flex;gap:8px;padding:12px 24px;background:var(--s1);border-bottom:1px solid var(--brd);overflow-x:auto;max-width:100vw;box-sizing:border-box;-webkit-overflow-scrolling:touch}
-.auc-thumb{width:80px;height:56px;border-radius:8px;cursor:pointer;border:2px solid transparent;overflow:hidden;flex-shrink:0;transition:border-color .2s}
+.auc-thumb{opacity:.55;width:80px;height:56px;border-radius:8px;cursor:pointer;border:2px solid transparent;overflow:hidden;flex-shrink:0;transition:border-color .2s,opacity .2s}
+.auc-thumb.active,.auc-thumb:hover{opacity:1}
 .auc-thumb.active{border-color:var(--gold)}
 .auc-body>div{min-width:0}
 #aucSpecs div{overflow-wrap:anywhere}
@@ -636,6 +639,7 @@ window.addEventListener('load',function(){setTimeout(loadAds,6000);});})();
     </button>
   </div>
   <div class="auc-gallery">
+    <img class="auc-bg" id="aucBg" alt="" aria-hidden="true" src="/torino/torino-5.jpg">
     <img class="auc-main-img" id="aucImg" alt="1968 Ford Torino Fastback" src="/torino/torino-5.jpg">
     <div class="auc-overlay"></div>
     <button type="button" class="auc-nav auc-prev" aria-label="Previous photo" onclick="stepPhoto(-1)"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg></button>
@@ -1514,6 +1518,7 @@ function photoIndex(list) { for (var i = 0; i < list.length; i++) { if (list[i].
 function updatePhotoNav() {
   var list = photoThumbs(), g = document.querySelector('.auc-gallery'), n = document.getElementById('aucCount');
   if (g) g.classList.toggle('single', list.length < 2);
+  var bg = document.getElementById('aucBg'), mi = document.getElementById('aucImg'); if (bg && mi) bg.src = mi.src;
   if (n) n.textContent = (photoIndex(list) + 1) + ' / ' + list.length;
 }
 function stepPhoto(dir) {
