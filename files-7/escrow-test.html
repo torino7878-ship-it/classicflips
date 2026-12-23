@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow"><meta name="referrer" content="no-referrer"><title>Escrow test desk | Classic Flips</title>
+<style>
+:root{--gold:#C9A84C;--bg:#0b0b0c;--s:#151517;--b:#2c2c30;--t:#f3f0e8;--m:#a9a59b}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--t);font:16px/1.55 "DM Sans",system-ui,sans-serif}
+main{max-width:620px;margin:0 auto;padding:24px 18px 64px}h1,h2{font-family:"Playfair Display",Georgia,serif;font-weight:600;margin:0}
+h1{font-size:30px}h2{font-size:21px;margin-bottom:12px}p{margin:8px 0;color:var(--m)}
+.test{border:1px solid var(--gold);color:var(--gold);padding:10px 14px;border-radius:8px;margin:16px 0;font-weight:600}
+section{background:var(--s);border:1px solid var(--b);border-radius:12px;padding:18px;margin-top:18px}
+label{display:block;font-size:14px;margin:12px 0 4px}input,select{width:100%;padding:12px;font:inherit;background:#0e0e10;color:var(--t);border:1px solid #55555c;border-radius:8px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:0 12px}
+button{width:100%;margin-top:16px;padding:14px;font:inherit;font-weight:700;border-radius:8px;border:1px solid var(--gold);background:var(--gold);color:#111;cursor:pointer}
+button.alt{background:none;color:var(--gold)}button:disabled{opacity:.55}:focus-visible{outline:2px solid #fff;outline-offset:2px}
+.out{margin-top:14px;overflow-wrap:anywhere;white-space:pre-wrap}.err{color:#ff9b8f}#warn{color:#ffd27a}
+</style></head><body><main>
+<h1>Escrow test desk</h1>
+<div class="test">SANDBOX: test only. No real money moves.</div>
+<p>Use this once a buyer and seller have agreed on a price.</p>
+<section><label for="code">Desk code</label><input id="code" type="password" autocomplete="off"><p>The ESCROW_DESK_CODE you set in Vercel.</p></section>
+<section><h2>Start a deal</h2><form id="f">
+<label for="car">Car</label><input id="car" required maxlength="120">
+<div class="two"><div><label for="year">Year</label><input id="year" inputmode="numeric" maxlength="4"></div><div><label for="make">Make</label><input id="make" maxlength="40"></div>
+<div><label for="vin">VIN</label><input id="vin" maxlength="40"></div><div><label for="odometer">Odometer</label><input id="odometer" inputmode="numeric" maxlength="20"></div></div>
+<label for="price">Agreed price (US$)</label><input id="price" type="number" min="100" max="10000000" step="0.01" inputmode="decimal" required>
+<label for="buyer">Buyer email (test account)</label><input id="buyer" type="email" required autocomplete="off">
+<label for="seller">Seller email (test account)</label><input id="seller" type="email" required autocomplete="off">
+<p id="warn" hidden>Dealer car: Escrow.com may show the buyer who the seller is. Check this in testing before using it for a real dealer sale.</p>
+<div class="two"><div><label for="rate">Your commission</label><select id="rate"><option value="4">4%: standard</option><option value="2.5">2.5%: dealer or Pro</option><option value="0">None</option></select></div>
+<div><label for="days">Inspection days</label><input id="days" type="number" min="1" max="30" value="3" required></div></div>
+<p id="sum"></p><button>Create test deal</button><div class="out" id="o1" role="status"></div></form></section>
+<section><h2>Check a deal</h2><form id="s"><label for="id">Deal number</label><input id="id" inputmode="numeric" required><button class="alt">Check status</button><div class="out" id="o2" role="status"></div></form></section>
+<section><h2>Automatic updates</h2><p>Tap once, after your key is in Vercel.</p><button class="alt" id="w" type="button">Connect updates</button><div class="out" id="o3" role="status"></div></section>
+</main><script>
+var $=function(i){return document.getElementById(i)},q=new URLSearchParams(location.search);
+['car','year','make','price'].forEach(function(k){if(q.get(k))$(k).value=q.get(k)});
+if(q.get('dealer')==='1'){$('rate').value='2.5';$('warn').hidden=false}
+function usd(n){return 'US$'+Number(n).toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2})}
+function sum(){var p=+$('price').value,c=Math.round(p*$('rate').value)/100;$('sum').textContent=p>0?'Buyer pays '+usd(p)+' for the car. Your commission: '+usd(c)+', from the seller. Escrow.com’s fee is split 50/50.':''}
+$('price').oninput=$('rate').onchange=sum;sum();
+function show(d){var a=['Deal #'+d.id,d.description||''];d.parties.forEach(function(p){a.push(p.role+': '+p.customer+(p.agreed?' (agreed)':' (not agreed yet)'))});
+d.items.forEach(function(i){var s=Object.keys(i.status).filter(function(k){return i.status[k]===true});a.push(i.title+': '+usd(i.amount)+(i.paid?', paid':', not paid yet')+(s.length?', '+s.join(', '):''));i.fees.forEach(function(f){a.push('   '+f.type+' fee '+(f.amount?usd(f.amount):'')+' paid by '+f.payer)})});return a.join('\n')}
+async function send(btn,out,body){btn.disabled=true;out.className='out';out.textContent='Working…';body.code=$('code').value;
+try{var r=await fetch('/api/escrow',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(body)}),j=await r.json();
+if(!r.ok){out.className='out err';out.textContent=j.error+(j.detail?'\n'+JSON.stringify(j.detail,null,1):'')}else{out.textContent=j.deal?show(j.deal):j.message;if(j.deal)$('id').value=j.deal.id}}
+catch(e){out.className='out err';out.textContent='Could not get an answer. If you were creating a deal, check your Sandbox account before trying again.'}btn.disabled=false}
+$('f').onsubmit=function(e){e.preventDefault();var b={action:'create'};['car','year','make','vin','odometer','price','buyer','seller','rate','days'].forEach(function(k){b[k]=$(k).value});send(this.querySelector('button'),$('o1'),b)};
+$('s').onsubmit=function(e){e.preventDefault();send(this.querySelector('button'),$('o2'),{action:'status',id:$('id').value.trim()})};
+$('w').onclick=function(){send(this,$('o3'),{action:'webhook'})};
+</script></body></html>

@@ -1430,6 +1430,13 @@ function openCar(car) {
   var bb = document.getElementById('aucBidBtn');
   if (bb) { bb.textContent = isDemo ? 'List your real car free' : 'Make an offer or ask a question'; bb.onclick = function() { openModal(isDemo ? 'sellModal' : 'bidModal'); }; }
   var ab = document.getElementById('aucAlertBtn'); if (ab) ab.style.display = isDemo ? 'none' : '';
+  // Escrow sandbox button: preview copies only, never shown on classicflips.com
+  if (ab && /-git-escrow-sandbox-/.test(location.hostname)) {
+    var eb = document.getElementById('aucEscrowBtn');
+    if (!eb) { eb = document.createElement('button'); eb.id = 'aucEscrowBtn'; eb.className = 'btn btn-outline auc-btn'; eb.textContent = 'Buy with Escrow (test)'; ab.parentNode.insertBefore(eb, ab); }
+    eb.style.display = isDemo ? 'none' : '';
+    eb.onclick = function() { var y = /^(\d{4}) \u00b7 ([^\u00b7]+)/.exec(car.sub || '') || []; location.href = '/escrow-test.html?' + new URLSearchParams({car: ((y[1] || '') + ' ' + car.name).trim(), year: y[1] || '', make: (y[2] || '').trim(), price: car.bid || '', dealer: car.dealer ? '1' : '0'}); };
+  }
   var descEl = document.getElementById('aucDesc');
   if (descEl) descEl.textContent = car.desc || 'A rare opportunity to acquire one of the finest examples available on the global market.';
   var gf = document.getElementById('aucGaugeFill');
