@@ -1,5 +1,12 @@
 {
+  "installCommand": "",
+  "buildCommand": "node build-pages.js",
+  "outputDirectory": "dist",
+  "trailingSlash": false,
+  "redirects": [
+    { "source": "/cars", "destination": "/#listings", "permanent": false }
+  ],
   "rewrites": [
-    { "source": "/(.*)", "destination": "/index.html" }
+    { "source": "/((?!cars/).*)", "destination": "/index.html" }
   ]
 }

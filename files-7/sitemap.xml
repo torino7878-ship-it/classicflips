@@ -1,33 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
-        xmlns:xhtml="http://www.w3.org/1999/xhtml">
-
-  <url>
-    <loc>https://classicflips.com/</loc>
-    <lastmod>2026-07-13</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>1.0</priority>
-  </url>
-
-  <url>
-    <loc>https://classicflips.com/#listings</loc>
-    <lastmod>2026-07-13</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-  </url>
-
-  <url>
-    <loc>https://classicflips.com/#how</loc>
-    <lastmod>2026-07-13</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-
-  <url>
-    <loc>https://classicflips.com/#pricing</loc>
-    <lastmod>2026-07-13</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://www.classicflips.com/</loc></url>
+  <url><loc>https://www.classicflips.com/cars/1968-ford-torino-fastback</loc></url>
+  <url><loc>https://www.classicflips.com/cars/1998-nissan-skyline-gt-t-r34</loc></url>
+  <url><loc>https://www.classicflips.com/cars/1989-honda-crx-drag-car</loc></url>
+  <url><loc>https://www.classicflips.com/cars/1968-chevrolet-camaro</loc></url>
+  <url><loc>https://www.classicflips.com/cars/1952-chevrolet-3100-pickup</loc></url>
+  <url><loc>https://www.classicflips.com/cars/1930-ford-model-a-hot-rod</loc></url>
+  <url><loc>https://www.classicflips.com/cars/1968-pontiac-parisienne</loc></url>
+  <url><loc>https://www.classicflips.com/cars/1966-ford-mustang</loc></url>
+  <url><loc>https://www.classicflips.com/cars/1954-chevrolet-bel-air</loc></url>
+  <url><loc>https://www.classicflips.com/cars/1969-austin-healey-sprite</loc></url>
+  <url><loc>https://www.classicflips.com/cars/1977-volkswagen-bus</loc></url>
+  <url><loc>https://www.classicflips.com/cars/1957-chevrolet-bel-air</loc></url>
+  <url><loc>https://www.classicflips.com/cars/1959-chevrolet-corvette</loc></url>
 </urlset>
