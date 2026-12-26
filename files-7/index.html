@@ -41,7 +41,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=DM+Sans:wght@400;500;600&display=swap" rel="preload" as="style" onload="this.onload=null;this.rel='stylesheet'">
 <noscript><link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet"></noscript>
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"Classic Flips Media","alternateName":"Classic Flips","url":"https://www.classicflips.com","description":"Global collector car marketplace \u2014 JDM, muscle and European classics. Free to list, 4% fee on sale.","contactPoint":{"@type":"ContactPoint","email":"hello@classicflips.com","contactType":"customer service"},"sameAs":["https://www.instagram.com/biz.7878","https://www.tiktok.com/@classicflipsmedia"],"areaServed":"Worldwide","foundingDate":"2026","address":{"@type":"PostalAddress","addressLocality":"Chilliwack","addressRegion":"BC","addressCountry":"CA"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"Classic Flips Media","alternateName":"Classic Flips","url":"https://www.classicflips.com","description":"Global collector car marketplace \u2014 JDM, muscle and European classics. Free to list, 4% fee on sale.","contactPoint":{"@type":"ContactPoint","email":"hello@classicflips.com","contactType":"customer service"},"sameAs":["https://www.instagram.com/classicflipsmedia","https://www.tiktok.com/@classicflipsmedia"],"areaServed":"Worldwide","foundingDate":"2026","address":{"@type":"PostalAddress","addressLocality":"Chilliwack","addressRegion":"BC","addressCountry":"CA"}}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How does Classic Flips work?","acceptedAnswer":{"@type":"Answer","text":"Sellers list free, buyers make offers from anywhere. 4% fee only on successful sale. Buyer and seller complete payment directly; we recommend a licensed escrow service such as Escrow.com."}},{"@type":"Question","name":"What is the Flip Score?","acceptedAnswer":{"@type":"Answer","text":"Automated 0-100 estimate of flip potential based on public market data. Informational only. Not a guarantee of value or profit. Always inspect before buying."}},{"@type":"Question","name":"How much does it cost to sell?","acceptedAnswer":{"@type":"Answer","text":"Free to list. 4% commission only when your vehicle sells. Pro members pay 2.5%."}}]}</script>
 <style>
 *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
@@ -541,6 +541,7 @@ window.addEventListener('load',function(){setTimeout(loadAds,6000);});})();
         <button class="btn btn-outline" style="width:100%;justify-content:center" onclick="openModal('dealerModal')">Become a dealer partner</button>
       </div>
     </div>
+    <p style="text-align:center;margin-top:24px;color:var(--muted);font-size:15px">Already listed? <button onclick="goStripe('featured')" style="color:var(--gold);text-decoration:underline;font-size:15px;padding:0">Make it a Featured Listing for US$29/month</button></p>
   </section>
 
   <div class="divider"></div>
@@ -599,6 +600,7 @@ window.addEventListener('load',function(){setTimeout(loadAds,6000);});})();
         <div class="footer-logo">Classic <span>Flips</span></div>
         <p class="footer-tag">The global marketplace for collector cars. JDM, muscle, and European classics.</p>
         <p class="footer-contact"><a href="mailto:hello@classicflips.com">hello@classicflips.com</a></p>
+        <p class="footer-contact" style="margin-top:12px"><a href="https://www.instagram.com/classicflipsmedia" target="_blank" rel="noopener">Instagram</a> &#183; <a href="https://www.tiktok.com/@classicflipsmedia" target="_blank" rel="noopener">TikTok</a></p>
       </div>
       <div>
         <div class="footer-head">Platform</div>
@@ -696,10 +698,6 @@ window.addEventListener('load',function(){setTimeout(loadAds,6000);});})();
         <button class="p-link" onclick="openModal('shipModal')">
           <svg class="p-link-icon" viewBox="0 0 20 20" fill="none"><rect x="2" y="7" width="12" height="8" rx="1" stroke="#C9A84C" stroke-width="1.3"/><path d="M14 10l2 2v3h-2" stroke="#C9A84C" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/><circle cx="6" cy="16" r="1.5" stroke="#C9A84C" stroke-width="1.3"/><circle cx="14" cy="16" r="1.5" stroke="#C9A84C" stroke-width="1.3"/></svg>
           Shipping quote
-        </button>
-        <button class="p-link" onclick="goStripe('featured')" style="border-top:1px solid var(--brd2);margin-top:8px;padding-top:12px">
-          <svg class="p-link-icon" viewBox="0 0 20 20" fill="none"><path d="M10 2l2 6h6l-5 4 2 6-5-4-5 4 2-6-5-4h6z" stroke="#C9A84C" stroke-width="1.3" stroke-linejoin="round"/></svg>
-          Featured Listing &#8212; US$29/month
         </button>
         <button class="p-link" onclick="openModal('inspectModal')">
           <svg class="p-link-icon" viewBox="0 0 20 20" fill="none"><circle cx="9" cy="9" r="6" stroke="#C9A84C" stroke-width="1.3"/><path d="M13.5 13.5l3 3" stroke="#C9A84C" stroke-width="1.3" stroke-linecap="round"/></svg>
